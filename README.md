@@ -21,35 +21,91 @@ Designer, engineer and photographer from the Netherlands. I work across graphic 
 
 A family of local web apps that each do one job, built on one shared UI library, each with its own repository and its own data repository. Plain HTML, CSS and JavaScript modules, no framework or build step, served by small Node.js servers and started from Windows tray apps.
 
-**Shared**
-- **Shared UI library:** one design system for every app: layout shell, bento cards, sortable and filterable tables, line charts, light/dark, Dutch/English, print and A4 styles, and a site kit for personal sites
+### Shared
 
-**Personal apps**
-- **Invoice Builder:** invoices and quotes with a live A4 preview and PDF export, Dutch/English
-- **Resume Builder:** blocks you arrange yourself, a timeline, A4 portrait or landscape, ATS-readable output
-- **Planner:** lists, a day plan and a week plan
-- **Expense Splitter:** splits trip and event costs fairly, in any currency
-- **App Inventory:** an overview of my local web apps, their ports, repositories and status
-- **Personal tray (WinUI 3, C#):** one tray app and one local server for all personal apps
+**Shared UI library**
+*Built with:* JavaScript (ES modules), lit-html, CSS, Node.js helpers
+One design system for every app: layout shell, bento cards, sortable and filterable tables, line charts, light/dark, Dutch/English, print and A4 styles, and a site kit for personal sites.
 
-**Monoframe**
-- **Monoframe site:** a digital business card and short resume for my design and photography studio, English and Dutch
+### Personal apps
 
-**MSClassic (tools for the MapleStory Classic world)**
-- **Hub (Node.js, SQLite):** the local server, database and Wiki behind the MSClassic apps
-- **Market:** reads the player market, interprets prices and learns from history
-- **Market extension (Chromium, Manifest V3):** reads public market pages into the local hub
-- **Scroll Lab, Sin Builder, Potion Market, NX Portfolio:** planners and calculators for scrolling, gear, potions and cash items
-- **Buff Watch:** recognises buff icons from a shared game window in the browser, learns their countdown digits from recordings, and alerts before a buff runs out; reads the picture only, sends nothing to the game
-- **BWatcher (C#, Windows):** a companion window for Buff Watch with live status, recording controls and an alert overlay over the game
-- **MSClassic tray (WinUI 3, C#):** starts and stops the hub and apps
+**Invoice Builder**
+*Built with:* JavaScript (ES modules), CSS, Node.js server
+Invoices and quotes with a live A4 preview and PDF export, Dutch/English.
 
-**Earlier and ongoing**
-- **Visual monitor toolkit (Python, PyQt6):** reusable screen monitoring and overlays with image matching, state checks and alerts
-- **Desktop apps:** WinUI 3 batch renamer, C# monitor dimming app, tray app for sound and renaming
-- **Userscripts:** YouTube quick navigation, filters for low-view and short videos, hiding Shorts
-- **Data management and engineering:** Revit and CAD automation with families, nested families and standard modular and smart building for projects, plus business operations
+**Resume Builder**
+*Built with:* JavaScript (ES modules), CSS, Node.js server
+Blocks you arrange yourself, a timeline, A4 portrait or landscape, ATS-readable output.
 
+**Planner**
+*Built with:* JavaScript (ES modules), CSS, Node.js server, installable web app (PWA)
+Lists, a day plan and a week plan.
+
+**Expense Splitter**
+*Built with:* JavaScript (ES modules), CSS, Node.js server
+Splits trip and event costs fairly, in any currency.
+
+**App Inventory**
+*Built with:* JavaScript (ES modules), PowerShell, Node.js server
+An overview of my local web apps, their ports, repositories and status.
+
+**Personal tray**
+*Built with:* C#, WinUI 3, .NET
+One tray app and one local server for all personal apps.
+
+### Monoframe
+
+**Monoframe site**
+*Built with:* JavaScript (ES modules), CSS, Node.js server
+A digital business card and short resume for my design and photography studio, English and Dutch.
+
+### MSClassic (tools for the MapleStory Classic world)
+
+**Hub**
+*Built with:* JavaScript (Node.js), SQLite
+The local server, database and Wiki behind the MSClassic apps.
+
+**Market**
+*Built with:* JavaScript (ES modules), lit-html, CSS
+Reads the player market, interprets prices and learns from history.
+
+**Market extension**
+*Built with:* JavaScript, Chromium extension (Manifest V3)
+Reads public market pages into the local hub.
+
+**Scroll Lab, Sin Builder, Potion Market, NX Portfolio**
+*Built with:* JavaScript (ES modules), lit-html, CSS, served by the hub
+Planners and calculators for scrolling, gear, potions and cash items.
+
+**Buff Watch**
+*Built with:* JavaScript, runs in the browser
+Recognises buff icons from a shared game window in the browser, learns their countdown digits from recordings, and alerts before a buff runs out. It reads the picture only and sends nothing to the game.
+
+**BWatcher**
+*Built with:* C#, WinUI 3, Windows App SDK, .NET 10
+A companion window for Buff Watch with live status, recording controls and an alert overlay over the game.
+
+**MSClassic tray**
+*Built with:* C#, WinUI 3, .NET
+Starts and stops the hub and apps.
+
+### Earlier and ongoing
+
+**Visual monitor toolkit**
+*Built with:* Python, PyQt6
+Reusable screen monitoring and overlays with image matching, state checks and alerts.
+
+**Desktop apps**
+*Built with:* C#, WinUI 3, .NET
+A batch file renamer, a monitor dimming app, and a tray app for sound and renaming.
+
+**Userscripts**
+*Built with:* JavaScript
+YouTube quick navigation, filters for low-view and short videos, and hiding Shorts.
+
+**Data management and engineering**
+*Built with:* Revit, Dynamo, AutoCAD
+Revit and CAD automation with families, nested families and standard modular and smart building for projects, plus business operations.
 ## 🔜 Next
 
 - **Self-hosting:** running the web apps on my own NAS and domain
