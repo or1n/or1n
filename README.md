@@ -23,88 +23,88 @@ A family of local web apps that each do one job, built on one shared UI library,
 
 ### Shared
 
-**Shared UI library**
-*Built with:* JavaScript (ES modules), lit-html, CSS, Node.js helpers
+**Shared UI library**  
+*Built with:* JavaScript (ES modules), lit-html, CSS, Node.js helpers  
 One design system for every app: layout shell, bento cards, sortable and filterable tables, line charts, light/dark, Dutch/English, print and A4 styles, and a site kit for personal sites.
 
 ### Personal apps
 
-**Invoice Builder**
-*Built with:* JavaScript (ES modules), CSS, Node.js server
+**Invoice Builder**  
+*Built with:* JavaScript (ES modules), CSS, Node.js server  
 Invoices and quotes with a live A4 preview and PDF export, Dutch/English.
 
-**Resume Builder**
-*Built with:* JavaScript (ES modules), CSS, Node.js server
+**Resume Builder**  
+*Built with:* JavaScript (ES modules), CSS, Node.js server  
 Blocks you arrange yourself, a timeline, A4 portrait or landscape, ATS-readable output.
 
-**Planner**
-*Built with:* JavaScript (ES modules), CSS, Node.js server, installable web app (PWA)
+**Planner**  
+*Built with:* JavaScript (ES modules), CSS, Node.js server, installable web app (PWA)  
 Lists, a day plan and a week plan.
 
-**Expense Splitter**
-*Built with:* JavaScript (ES modules), CSS, Node.js server
+**Expense Splitter**  
+*Built with:* JavaScript (ES modules), CSS, Node.js server  
 Splits trip and event costs fairly, in any currency.
 
-**App Inventory**
-*Built with:* JavaScript (ES modules), PowerShell, Node.js server
+**App Inventory**  
+*Built with:* JavaScript (ES modules), PowerShell, Node.js server  
 An overview of my local web apps, their ports, repositories and status.
 
-**Personal tray**
-*Built with:* C#, WinUI 3, .NET
+**Personal tray**  
+*Built with:* C#, WinUI 3, .NET  
 One tray app and one local server for all personal apps.
 
 ### Monoframe
 
-**Monoframe site**
-*Built with:* JavaScript (ES modules), CSS, Node.js server
+**Monoframe site**  
+*Built with:* JavaScript (ES modules), CSS, Node.js server  
 A digital business card and short resume for my design and photography studio, English and Dutch.
 
 ### MSClassic (tools for the MapleStory Classic world)
 
-**Hub**
-*Built with:* JavaScript (Node.js), SQLite
+**Hub**  
+*Built with:* JavaScript (Node.js), SQLite  
 The local server, database and Wiki behind the MSClassic apps.
 
-**Market**
-*Built with:* JavaScript (ES modules), lit-html, CSS
+**Market**  
+*Built with:* JavaScript (ES modules), lit-html, CSS  
 Reads the player market, interprets prices and learns from history.
 
-**Market extension**
-*Built with:* JavaScript, Chromium extension (Manifest V3)
+**Market extension**  
+*Built with:* JavaScript, Chromium extension (Manifest V3)  
 Reads public market pages into the local hub.
 
-**Scroll Lab, Sin Builder, Potion Market, NX Portfolio**
-*Built with:* JavaScript (ES modules), lit-html, CSS, served by the hub
+**Scroll Lab, Sin Builder, Potion Market, NX Portfolio**  
+*Built with:* JavaScript (ES modules), lit-html, CSS, served by the hub  
 Planners and calculators for scrolling, gear, potions and cash items.
 
-**Buff Watch**
-*Built with:* JavaScript, runs in the browser
+**Buff Watch**  
+*Built with:* JavaScript, runs in the browser  
 Recognises buff icons from a shared game window in the browser, learns their countdown digits from recordings, and alerts before a buff runs out. It reads the picture only and sends nothing to the game.
 
-**BWatcher**
-*Built with:* C#, WinUI 3, Windows App SDK, .NET 10
+**BWatcher**  
+*Built with:* C#, WinUI 3, Windows App SDK, .NET 10  
 A companion window for Buff Watch with live status, recording controls and an alert overlay over the game.
 
-**MSClassic tray**
-*Built with:* C#, WinUI 3, .NET
+**MSClassic tray**  
+*Built with:* C#, WinUI 3, .NET  
 Starts and stops the hub and apps.
 
 ### Earlier and ongoing
 
-**Visual monitor toolkit**
-*Built with:* Python, PyQt6
+**Visual monitor toolkit**  
+*Built with:* Python, PyQt6  
 Reusable screen monitoring and overlays with image matching, state checks and alerts.
 
-**Desktop apps**
-*Built with:* C#, WinUI 3, .NET
+**Desktop apps**  
+*Built with:* C#, WinUI 3, .NET  
 A batch file renamer, a monitor dimming app, and a tray app for sound and renaming.
 
-**Userscripts**
-*Built with:* JavaScript
+**Userscripts**  
+*Built with:* JavaScript  
 YouTube quick navigation, filters for low-view and short videos, and hiding Shorts.
 
-**Data management and engineering**
-*Built with:* Revit, Dynamo, AutoCAD
+**Data management and engineering**  
+*Built with:* Revit, Dynamo, AutoCAD  
 Revit and CAD automation with families, nested families and standard modular and smart building for projects, plus business operations.
 ## 🔜 Next
 
