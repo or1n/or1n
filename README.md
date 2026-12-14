@@ -86,6 +86,14 @@ A family of local web apps that each do one job, built on one shared UI library,
 - **Currently:** JavaScript (Node.js), C#, Python, C, TypeScript, HTML, CSS, SQL (SQLite), PowerShell, CMD, XAML, JSON, Google Apps Script, YAML
 - **Earlier:** C++, Java, ActionScript, Assembler, Lua (Cheat Engine), VBA, AutoHotkey
 
+## 🧩 Dev tools I use
+
+- **Languages and runtimes:** Python 3.14, Node.js (via nvm for Windows), .NET 10 and 8 SDKs
+- **Editor and shell:** Visual Studio Code Insiders, PowerShell 7 (Preview)
+- **Source control:** Git, GitHub CLI, GitHub Desktop
+- **Build:** CMake, Visual Studio Build Tools 2022
+- **Containers and Linux:** Docker Desktop, WSL
+- **Windows automation and debugging:** AutoHotkey, Sysinternals Handle
 ## 🔒 Repositories
 
 Most of my repositories are private for now. I'll open them up when something is ready to share or when there's outside interest.
