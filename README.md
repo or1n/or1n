@@ -23,59 +23,55 @@ A family of local web apps that each do one job, built on one shared UI library,
 
 ### Shared
 
-**Shared UI library**  
-*Built with:* JavaScript (ES modules), lit-html, CSS, Node.js helpers  
-One design system for every app: layout shell, bento cards, sortable and filterable tables, line charts, light/dark, Dutch/English, print and A4 styles, and a site kit for personal sites.
+**Shared library**  
+*What is different:* every page draws through lit-html under a strict Content Security Policy with Trusted Types, so no string ever becomes markup. One suite server adds the security headers, a rate limit, cross-site write checks and a write token. Pages open with a pixel-style loading bar that shows percent, time left and what the server is doing; the cursor is one sprite sheet that can never disappear; edited rows keep their exact position on screen (a small keep-position helper); shared files are served with fingerprinted long-lived caching and brotli, and the layout is cached so the first paint does not flash.
 
 ### Personal apps
 
+Each is its own repository with its own data folder, served from one local origin.
+
 **Invoice Builder**  
-*Built with:* JavaScript (ES modules), CSS, Node.js server  
-Invoices and quotes with a live A4 preview and PDF export, Dutch/English.
+*What is different:* the money maths is a pure, tested module and the live A4 preview and the PDF use the same render. Saves are guarded against stale writes (HTTP 409) and backed up daily.
 
 **Resume Builder**  
-*Built with:* JavaScript (ES modules), CSS, Node.js server  
-Blocks you arrange yourself, a timeline, A4 portrait or landscape, ATS-readable output.
+*What is different:* blocks you arrange yourself, one print render for preview and PDF, a repair step on every write so old data keeps loading, and the same stale-write guard and daily backups.
 
 **Planner**  
-*Built with:* JavaScript (ES modules), CSS, Node.js server, installable web app (PWA)  
-Lists, a day plan and a week plan.
+*What is different:* a DOM-free core, per-profile tasks stored as a file plus an append-only event log, calendar feeds with an SSRF check, secrets encrypted with AES-256-GCM, installable as a web app.
 
 **Expense Splitter**  
-*Built with:* JavaScript (ES modules), CSS, Node.js server  
-Splits trip and event costs fairly, in any currency.
+*What is different:* money held as integer cents and split with the largest-remainder method so the shares always add up. Exchange rates are looked up by the browser, not the server.
 
 **App Inventory**  
-*Built with:* JavaScript (ES modules), PowerShell, Node.js server  
-An overview of my local web apps, their ports, repositories and status.
+*What is different:* a PowerShell collector and job runner feeding a small Node server, rules kept as JSON files, and its own key-based access control with a lockout.
 
 **Personal tray**  
-*Built with:* C#, WinUI 3, .NET  
-One tray app and one local server for all personal apps.
+*Built with:* C#, WinUI 3, .NET. One tray app that starts one local server for five apps on a single origin.
 
 ### Monoframe
 
 **Monoframe site**  
-*Built with:* JavaScript (ES modules), CSS, Node.js server  
-A digital business card and short resume for my design and photography studio, English and Dutch.
+*What is different:* a static bilingual site with no API and no data, served by the same suite server with an allow-list of files and no-cache headers.
 
 ### MSClassic (tools for the MapleStory Classic world)
 
 **Hub**  
-*Built with:* JavaScript (Node.js), SQLite  
-The local server, database and Wiki behind the MSClassic apps.
-
-**Market**  
-*Built with:* JavaScript (ES modules), lit-html, CSS  
-Reads the player market, interprets prices and learns from history.
+*What is different:* Node 26 with built-ins only (node:http, node:sqlite, node:crypto). The database changes through additive, snapshot-tested migrations. Slow answers are memoised with content-hash ETags and warmed at start, so a repeat request is a 304. Every write route has a declared shape that is checked on the server. A small "what do you still need" route lets the extension skip what the hub already holds, and a game-version timeline compares the local game-file extract with the news.
 
 **Market extension**  
-*Built with:* JavaScript, Chromium extension (Manifest V3)  
-Reads public market pages into the local hub.
+*What is different:* Manifest V3 with only storage and alarms permissions. Each site gets its own panel and console layout from one table. It reads only declared fields and posts them straight to the hub, never whole pages. Pollers are polite by design: fixed gaps, conditional requests, backoff on Retry-After, and a lookup of what the hub still needs before any request.
 
-**Scroll Lab, Sin Builder, Potion Market, NX Portfolio**  
-*Built with:* JavaScript (ES modules), lit-html, CSS, served by the hub  
-Planners and calculators for scrolling, gear, potions and cash items.
+**Market**  
+*What is different:* no server or maths of its own: a lit-html page over memoised, read-only hub answers.
+
+**Scroll Lab and Sin Builder**  
+*What is different:* the maths lives in tested modules in the hub's formulas folder and the pages only draw. Sin Builder searches gear with a shared optimiser and matches items by exact name or id.
+
+**NX Portfolio**  
+*What is different:* a lean state plus a separate cached snapshot history, row patching instead of full table rebuilds so an add feels instant, and a debounced atomic save.
+
+**Potion Market**  
+*Built with:* plain Node and a pure calculation module. Archived.
 
 **Buff Watch**  
 *Built with:* JavaScript, runs in the browser  
