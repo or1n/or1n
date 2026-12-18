@@ -1,6 +1,8 @@
 # Hi, I'm Orin 👋
 
-Designer, engineer and photographer from the Netherlands. I work across graphic design, photography, CAD/BIM, automation and web development, and I build tools that make everyday work easier and look better.
+**Designer, engineer and photographer from the Netherlands: I build tools that make everyday work easier and look better**
+
+I work across graphic design, photography, CAD/BIM, data engineering, automation and web development.
 
 <p>
   <img src="https://img.shields.io/badge/Graphic%20Design-degree%202016--2022-ff6b6b" alt="Graphic design degree">
@@ -17,94 +19,86 @@ Designer, engineer and photographer from the Netherlands. I work across graphic 
   <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
 </p>
 
-## 🛠 Current work
+> **How this is made.** I'm a software developer (or1n). I build and learn in the open and use AI coding assistants, mainly Claude (Anthropic), to draft, review and explain code. I design, test and decide every change myself. This is stated openly.
 
-A family of local web apps that each do one job, built on one shared UI library, each with its own repository and its own data repository. Plain HTML, CSS and JavaScript modules, no framework or build step, served by small Node.js servers and started from Windows tray apps.
+## 🛠 Current work: the web apps
 
-### Shared
+A family of local web apps that each do one job, on one shared UI/UX library, with a server per suite (plain Node, built-ins only) and no framework or build step. Umbrella repo: [or1ns-web-apps](https://github.com/or1n/or1ns-web-apps). Start there for the code map, diagrams and checks.
 
-**Shared library**  
-*What is different:* every page draws through lit-html under a strict Content Security Policy with Trusted Types, so no string ever becomes markup. One suite server adds the security headers, a rate limit, cross-site write checks and a write token. Pages open with a pixel-style loading bar that shows percent, time left and what the server is doing; the cursor is one sprite sheet that can never disappear; edited rows keep their exact position on screen (a small keep-position helper); shared files are served with fingerprinted long-lived caching and brotli, and the layout is cached so the first paint does not flash.
+**Theme.** The library has two styles: `maple-pixel` (only for the MapleStory Classic web apps, MWatch and the Chrome extension) and `standard` (flat, no pixel art, for Personal and Monoframe). Both show a loading screen.
 
-### Personal apps
+![How the web apps fit together](docs/diagrams/architecture.svg)
 
-Each is its own repository with its own data folder, served from one local origin.
+### 🍁 MSClassic: tools for the MapleStory Classic World MMORPG
+Pixel-art style, port 8770. Hub (Wiki) (public after history clean-up) owns the database, API and maths.
 
-**Invoice Builder**  
-*What is different:* the money maths is a pure, tested module and the live A4 preview and the PDF use the same render. Saves are guarded against stale writes (HTTP 409) and backed up daily.
+| App | What it does | Screenshot |
+| --- | --- | --- |
+| Hub (Wiki) (public after history clean-up) | Database, API and the Wiki with every item, buff, price and skill | _screenshot planned_ |
+| [Sin Builder](https://github.com/or1n/or1ns-web-msclassic-sin-builder) | Cheapest gear for an assassin's damage target | _screenshot planned_ |
+| [Scroll Lab](https://github.com/or1n/or1ns-web-msclassic-scroll-lab) | Buy, scroll and resell maths | _screenshot planned_ |
+| [Market](https://github.com/or1n/or1ns-web-msclassic-market) | Player market: inflation, timing and history | _screenshot planned_ |
+| NX Portfolio (public after history clean-up) | Cash items in meso and money | _screenshot planned_ |
+| [Chrome extension](https://github.com/or1n/or1ns-web-msclassic-market-chromium-extension) | Chrome extension that reads public market pages into the hub | _screenshot planned_ |
+| [Tray](https://github.com/or1n/or1ns-web-msclassic-tray) | Windows tray that starts and stops the servers | _screenshot planned_ |
 
-**Resume Builder**  
-*What is different:* blocks you arrange yourself, one print render for preview and PDF, a repair step on every write so old data keeps loading, and the same stale-write guard and daily backups.
+### 🧰 Personal: everyday apps
+Flat non-pixel theme with its own loading screen, port 8780.
 
-**Planner**  
-*What is different:* a DOM-free core, per-profile tasks stored as a file plus an append-only event log, calendar feeds with an SSRF check, secrets encrypted with AES-256-GCM, installable as a web app.
+| App | What it does | Screenshot |
+| --- | --- | --- |
+| [Planner](https://github.com/or1n/or1ns-web-personal-planner) | Lists, day plan and week plan | _screenshot planned_ |
+| Resume Builder (public after history clean-up) | CV builder with A4 layout and ATS-readable output | _screenshot planned_ |
+| [Invoices](https://github.com/or1n/or1ns-web-personal-invoices) | Invoices and quotes with live A4 preview and PDF | _screenshot planned_ |
+| [Expense Splitter](https://github.com/or1n/or1ns-web-personal-splitter) | Fair trip and event cost splitting in any currency | _screenshot planned_ |
+| [App Inventory](https://github.com/or1n/or1ns-web-personal-app-inventory) | Inventory of installed programs with a reviewable clean-up script | _screenshot planned_ |
+| [Tray](https://github.com/or1n/or1ns-web-personal-tray) | Windows tray and one local server | _screenshot planned_ |
 
-**Expense Splitter**  
-*What is different:* money held as integer cents and split with the largest-remainder method so the shares always add up. Exchange rates are looked up by the browser, not the server.
+### 🖼 Monoframe: studio site
+Flat non-pixel theme with a loading screen, port 8790.
 
-**App Inventory**  
-*What is different:* a PowerShell collector and job runner feeding a small Node server, rules kept as JSON files, and its own key-based access control with a lockout.
+| App | What it does | Screenshot |
+| --- | --- | --- |
+| [Monoframe site](https://github.com/or1n/or1ns-web-monoframe) | Bilingual business card for a design and photography studio | _screenshot planned_ |
 
-**Personal tray**  
-*Built with:* C#, WinUI 3, .NET. One tray app that starts one local server for five apps on a single origin.
+### 🔗 Shared base
+Shared UI/UX library (public after history clean-up): design tokens, loader, tables, cursor, keep-position and the suite server. Data repos `or1ns-web-personal-hub` and `or1ns-web-monoframe-hub` hold saved suite data (public after history clean-up).
 
-### Monoframe
+Public after history clean-up means the repo goes public once its history is free of game art, scraped data and personal details.
 
-**Monoframe site**  
-*What is different:* a static bilingual site with no API and no data, served by the same suite server with an allow-list of files and no-cache headers.
+### How it works
+![Server holds vs browser holds](docs/diagrams/server-vs-browser.svg)
+![Ingest flow](docs/diagrams/ingest-flow.svg)
+![Safety measures](docs/diagrams/safety.svg)
+![Backup, export and import](docs/diagrams/backup-export-import.svg)
+![Three suites](docs/diagrams/suites.svg)
 
-### MSClassic (tools for the MapleStory Classic world)
+### How the maths is calculated
+All maths runs on the server in plain Node (`node:http`, `node:sqlite`, `node:crypto`), in pure modules under `formulas/` with `node:test` next to each one. No Python. Apps only draw the answers.
 
-**Hub**  
-*What is different:* Node 26 with built-ins only (node:http, node:sqlite, node:crypto). The database changes through additive, snapshot-tested migrations. Slow answers are memoised with content-hash ETags and warmed at start, so a repeat request is a 304. Every write route has a declared shape that is checked on the server. A small "what do you still need" route lets the extension skip what the hub already holds, and a game-version timeline compares the local game-file extract with the news.
+### Maple Watch
+One page that merged the vitals overlay and the buff watch: it reads buff icons, countdown digits and HP, MP, EXP from the game window you share and alerts before a buff runs out. **MWatch** is its Windows companion (overlay, start key, recording). Pixels only, never the game process.
 
-**Market extension**  
-*What is different:* Manifest V3 with only storage and alarms permissions. Each site gets its own panel and console layout from one table. It reads only declared fields and posts them straight to the hub, never whole pages. Pollers are polite by design: fixed gaps, conditional requests, backoff on Retry-After, and a lookup of what the hub still needs before any request.
+![Maple Watch](docs/diagrams/maple-watch.svg)
 
-**Market**  
-*What is different:* no server or maths of its own: a lit-html page over memoised, read-only hub answers.
+### Desktop apps (first version)
+| App | What it does | How it works | How it is coded |
+| --- | --- | --- | --- |
+| MWatch | Overlay, start key, recording for Maple Watch | Hub event stream, click-through window, Raw Input | C#, .NET 10, WinUI 3, MVVM |
+| MSClassic and Personal tray | Start, stop and watch the local servers | Reads a config, runs node, restarts on change | One shared C# WinUI 3 program |
+| Batch renamer, monitor dimming | Rename files by date taken, dim monitors | Native windows, Windows APIs | C#, WinUI 3 |
 
-**Scroll Lab and Sin Builder**  
-*What is different:* the maths lives in tested modules in the hub's formulas folder and the pages only draw. Sin Builder searches gear with a shared optimiser and matches items by exact name or id.
+![Desktop apps](docs/diagrams/desktop-apps.svg)
 
-**NX Portfolio**  
-*What is different:* a lean state plus a separate cached snapshot history, row patching instead of full table rebuilds so an add feels instant, and a debounced atomic save.
+### App Inventory: PowerShell or Python
+PowerShell ships with Windows and reads the registry and winget directly, so nothing is installed; Python parses and tests more nicely but needs a runtime and wrappers. I chose PowerShell for the collector and plain Node for everything else.
 
-**Potion Market**  
-*Built with:* plain Node and a pure calculation module. Archived.
+### Contributions since 4 Dec 2026
+About 1,270 commits across 17 of my repos between 4 and 18 Dec 2026, counted with `git log` on my machine (static note, not live).
 
-**Buff Watch**  
-*Built with:* JavaScript, runs in the browser  
-Recognises buff icons from a shared game window in the browser, learns their countdown digits from recordings, and alerts before a buff runs out. It reads the picture only and sends nothing to the game.
-
-**BWatcher**  
-*Built with:* C#, WinUI 3, Windows App SDK, .NET 10  
-A companion window for Buff Watch with live status, recording controls and an alert overlay over the game.
-
-**MSClassic tray**  
-*Built with:* C#, WinUI 3, .NET  
-Starts and stops the hub and apps.
-
-### Earlier and ongoing
-
-**Visual monitor toolkit**  
-*Built with:* Python, PyQt6  
-Reusable screen monitoring and overlays with image matching, state checks and alerts.
-
-**Desktop apps**  
-*Built with:* C#, WinUI 3, .NET  
-A batch file renamer, a monitor dimming app, and a tray app for sound and renaming.
-
-**Userscripts**  
-*Built with:* JavaScript  
-YouTube quick navigation, filters for low-view and short videos, and hiding Shorts.
-
-**Data management and engineering**  
-*Built with:* Revit, Dynamo, AutoCAD  
-Revit and CAD automation with families, nested families and standard modular and smart building for projects, plus business operations.
 ## 🔜 Next
-
 - **Self-hosting:** running the web apps on my own NAS and domain
+- **Screenshots** for every repo (dark, transparent) and making the remaining repos public after their history clean-up
 
 ## 🧭 Timeline
 
@@ -123,36 +117,17 @@ Revit and CAD automation with families, nested families and standard modular and
 
 ## 🧰 Skills
 
-- **Design:** UI/UX design, interface design, graphic design, Adobe Creative Cloud (all apps), Adobe XD for front-end prototyping and testing
-- **Photography:** portrait, product and everyday photography, editing and retouching
-- **CAD and BIM:** Autodesk Revit (families, nested families, Dynamo, standard modular and smart building), AutoCAD (3D design and scripting), Vault Data Manager
-- **Web and front-end:** HTML, CSS, JavaScript, TypeScript, responsive and accessible front-end, design systems, Node.js servers and APIs, SQLite, SQL and MySQL, Chromium extensions (Manifest V3)
-- **Desktop and tooling:** Python with PyQt6, WinUI 3 and Windows Forms with C# (.NET), tray apps, C, PowerShell, CMD, AutoHotkey, VBA for Office, Google Apps Script
-- **Automation and reverse engineering:** userscripts, bots and macros, Cheat Engine (CT tables, Lua), memory scanning, function hooking, x86 assembly patching, packet analysis
-- **Mobile and root:** Android bootloader unlocking, custom recovery, boot image patching, Magisk, Zygisk, LSPosed, Play Integrity, Linux-based root workflows (adb and fastboot)
-- **Hardware and 3D printing:** Arduino, sensors, smart home devices, 3D modelling, iterative prototyping and printing
-- **Systems:** Microsoft ecosystem since 1998 (Windows 98, ME, 2000, XP, Vista, 7, 8, 10 and 11, Office from 97 to Microsoft 365, Visual Studio), Linux and WSL, self-hosted NAS, home servers, web hosting, Git and GitHub
+- **Full stack and design:** web (HTML, CSS, JavaScript, TypeScript, design systems, Node.js servers and APIs), Windows and WinUI apps (C#, .NET), mobile (Android, root and security research), UI/UX and graphic design, Adobe Creative Cloud, photography and more
+- **Data engineering and databases:** SQL, SQLite, MySQL, Autodesk Vault Data Management, Revit and Dynamo data workflows and more
+- **Tools:** SSH, MCP servers, git and GitHub, Node.js, C# and .NET, PowerShell, AutoHotkey, Docker, WSL
+- **CAD and BIM:** Autodesk Revit (families, nested families, Dynamo), AutoCAD (3D design and scripting)
+- **Automation and reverse engineering:** userscripts, bots, Cheat Engine (Lua), memory scanning, function hooking, packet analysis
+- **Hardware:** Arduino, sensors, smart home, 3D modelling and printing
+- **Systems:** Microsoft ecosystem since 1998, Linux and WSL, self-hosted NAS, web hosting
 
 ## 🗣 Languages I use
-
-- **Currently:** JavaScript (Node.js), C#, Python, C, TypeScript, HTML, CSS, SQL (SQLite), PowerShell, CMD, XAML, JSON, Google Apps Script, YAML
-- **Earlier:** C++, Java, ActionScript, Assembler, Lua (Cheat Engine), VBA, AutoHotkey
+- **Currently:** JavaScript (Node.js), C#, Python, C, TypeScript, HTML, CSS, SQL (SQLite), PowerShell, XAML, JSON, YAML
+- **Earlier:** C++, Java, ActionScript, Assembler, Lua, VBA, AutoHotkey
 
 ## 🧩 Dev tools I use
-
-- **Languages and runtimes:** Python 3.14, Node.js (via nvm for Windows), .NET 10 and 8 SDKs
-- **Editor and shell:** Visual Studio Code Insiders, PowerShell 7 (Preview)
-- **Source control:** Git, GitHub CLI, GitHub Desktop
-- **Build:** CMake, Visual Studio Build Tools 2022
-- **Containers and Linux:** Docker Desktop, WSL
-- **Windows automation and debugging:** AutoHotkey, Sysinternals Handle
-
-## 🔒 Repositories
-
-Most of my repositories are private for now. I'll open them up when something is ready to share or when there's outside interest.
-
-The web apps follow one naming scheme: `or1ns-web-<suite>-<app>` for an app and `or1ns-web-<suite>-data` for its data, so code and personal data stay apart. Older projects are archived rather than deleted.
-
-## 📈 GitHub stats
-
-![Orin's GitHub stats](https://github-readme-stats.vercel.app/api?username=or1n&show_icons=true&theme=radical)
+Python 3.14, Node.js (nvm for Windows), .NET 10 and 8, VS Code Insiders, PowerShell 7, Git, GitHub CLI, CMake, Docker Desktop, WSL, AutoHotkey.
