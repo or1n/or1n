@@ -32,34 +32,95 @@ A family of local web apps that each do one job, on one shared UI/UX library, wi
 ### 🍁 MSClassic: tools for the MapleStory Classic World MMORPG
 Pixel-art style, port 8770. [Hub (Wiki)](https://github.com/or1n/or1ns-web-msclassic-hub) owns the database, API and maths.
 
-| App | What it does | Screenshot |
-| --- | --- | --- |
-| [Hub (Wiki)](https://github.com/or1n/or1ns-web-msclassic-hub) | Database, API and the Wiki with every item, buff, price and skill | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-hub/main/docs/screenshots/01-items.png" width="320" alt="msclassic-hub"> |
-| [Sin Builder](https://github.com/or1n/or1ns-web-msclassic-sin-builder) | Cheapest gear for an assassin's damage target | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-sin-builder/main/docs/screenshots/01-builder.png" width="320" alt="msclassic-sin-builder"> |
-| [Scroll Lab](https://github.com/or1n/or1ns-web-msclassic-scroll-lab) | Buy, scroll and resell maths | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-scroll-lab/main/docs/screenshots/01-character.png" width="320" alt="msclassic-scroll-lab"> |
-| [Market](https://github.com/or1n/or1ns-web-msclassic-market) | Player market: inflation, timing and history | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-market/main/docs/screenshots/01-inflation.png" width="320" alt="msclassic-market"> |
-| [NX Portfolio](https://github.com/or1n/or1ns-web-msclassic-nx-portfolio) | Cash items in meso and money | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-nx-portfolio/main/docs/screenshots/01-hero.png" width="320" alt="msclassic-nx-portfolio"> |
-| [Chrome extension](https://github.com/or1n/or1ns-web-msclassic-market-chromium-extension) | Chrome extension that reads public market pages into the hub | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-market-chromium-extension/main/docs/screenshots/01-panel.png" width="320" alt="msclassic-market-chromium-extension"> |
-| [Tray](https://github.com/or1n/or1ns-web-msclassic-tray) | Windows tray that starts and stops the servers | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-tray/main/docs/screenshots/01-menu.png" width="320" alt="msclassic-tray"> |
+#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/wiki.png" width="28" height="28" alt=""> MSCLASSIC · Hub (Wiki)
+
+Database, API and the Wiki with every item, buff, price and skill.
+
+[Open repo →](https://github.com/or1n/or1ns-web-msclassic-hub)
+
+#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/claw.png" width="28" height="28" alt=""> MSCLASSIC · Sin Builder
+
+Cheapest gear for an assassin's damage target.
+
+[Open repo →](https://github.com/or1n/or1ns-web-msclassic-sin-builder)
+
+#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/scroll.png" width="28" height="28" alt=""> MSCLASSIC · Scroll Lab
+
+Buy, scroll and resell maths.
+
+[Open repo →](https://github.com/or1n/or1ns-web-msclassic-scroll-lab)
+
+#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/compass.png" width="28" height="28" alt=""> MSCLASSIC · Market
+
+Player market: inflation, timing and history.
+
+[Open repo →](https://github.com/or1n/or1ns-web-msclassic-market)
+
+#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/nx.png" width="28" height="28" alt=""> MSCLASSIC · NX Portfolio
+
+Cash items in meso and money.
+
+[Open repo →](https://github.com/or1n/or1ns-web-msclassic-nx-portfolio)
+
+#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/market.png" width="28" height="28" alt=""> MSCLASSIC · Chrome extension
+
+Chrome extension that reads public market pages into the hub.
+
+[Open repo →](https://github.com/or1n/or1ns-web-msclassic-market-chromium-extension)
+
+#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="28" height="28" alt=""> MSCLASSIC · Tray
+
+Windows tray that starts and stops the servers.
+
+[Open repo →](https://github.com/or1n/or1ns-web-msclassic-tray)
 
 ### 🧰 Personal: everyday apps
 Flat non-pixel theme with its own loading screen, port 8780.
 
-| App | What it does | Screenshot |
-| --- | --- | --- |
-| [Planner](https://github.com/or1n/or1ns-web-personal-planner) | Lists, day plan and week plan | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-planner/master/docs/screenshots/01-my-day.png" width="320" alt="personal-planner"> |
-| [Resume Builder](https://github.com/or1n/or1ns-web-personal-resume) | CV builder with A4 layout and ATS-readable output | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-resume/master/docs/screenshots/01-preview.png" width="320" alt="personal-resume"> |
-| [Invoices](https://github.com/or1n/or1ns-web-personal-invoices) | Invoices and quotes with live A4 preview and PDF | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-invoices/master/docs/screenshots/02-preview.png" width="320" alt="personal-invoices"> |
-| [Expense Splitter](https://github.com/or1n/or1ns-web-personal-splitter) | Fair trip and event cost splitting in any currency | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-splitter/main/docs/screenshots/01-expenses.png" width="320" alt="personal-splitter"> |
-| [App Inventory](https://github.com/or1n/or1ns-web-personal-app-inventory) | Inventory of installed programs with a reviewable clean-up script | _screenshot planned_ |
-| [Tray](https://github.com/or1n/or1ns-web-personal-tray) | Windows tray and one local server | _screenshot planned_ |
+#### 🗓 PERSONAL · Planner
+
+Lists, day plan and week plan.
+
+[Open repo →](https://github.com/or1n/or1ns-web-personal-planner)
+
+#### 📄 PERSONAL · Resume Builder
+
+CV builder with A4 layout and ATS-readable output.
+
+[Open repo →](https://github.com/or1n/or1ns-web-personal-resume)
+
+#### 🧾 PERSONAL · Invoices
+
+Invoices and quotes with live A4 preview and PDF.
+
+[Open repo →](https://github.com/or1n/or1ns-web-personal-invoices)
+
+#### ➗ PERSONAL · Expense Splitter
+
+Fair trip and event cost splitting in any currency.
+
+[Open repo →](https://github.com/or1n/or1ns-web-personal-splitter)
+
+#### 🗂 PERSONAL · App Inventory
+
+Inventory of installed programs with a reviewable clean-up script.
+
+[Open repo →](https://github.com/or1n/or1ns-web-personal-app-inventory)
+
+#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="28" height="28" alt=""> PERSONAL · Tray
+
+Windows tray and one local server.
+
+[Open repo →](https://github.com/or1n/or1ns-web-personal-tray)
 
 ### 🖼 Monoframe: studio site
 Flat non-pixel theme with a loading screen, port 8790.
 
-| App | What it does | Screenshot |
-| --- | --- | --- |
-| [Monoframe site](https://github.com/or1n/or1ns-web-monoframe) | Bilingual business card for a design and photography studio | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-monoframe/main/docs/screenshots/02-work.png" width="320" alt="monoframe"> |
+#### 🖼 MONOFRAME · Monoframe site
+
+Bilingual business card for a design and photography studio.
+
+[Open repo →](https://github.com/or1n/or1ns-web-monoframe)
 
 ### 🔗 Shared base
 [Shared UI/UX library](https://github.com/or1n/or1ns-web-shared): design tokens, loader, tables, cursor, keep-position and the suite server. Data repos [or1ns-web-personal-hub](https://github.com/or1n/or1ns-web-personal-hub) and [or1ns-web-monoframe-hub](https://github.com/or1n/or1ns-web-monoframe-hub) hold saved suite data.
