@@ -47,9 +47,9 @@ Flat non-pixel theme with its own loading screen, port 8780.
 
 | App | What it does | Screenshot |
 | --- | --- | --- |
-| [Planner](https://github.com/or1n/or1ns-web-personal-planner) | Lists, day plan and week plan | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-planner/main/docs/screenshots/01-my-day.png" width="320" alt="personal-planner"> |
-| [Resume Builder](https://github.com/or1n/or1ns-web-personal-resume) | CV builder with A4 layout and ATS-readable output | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-resume/main/docs/screenshots/01-preview.png" width="320" alt="personal-resume"> |
-| [Invoices](https://github.com/or1n/or1ns-web-personal-invoices) | Invoices and quotes with live A4 preview and PDF | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-invoices/main/docs/screenshots/02-preview.png" width="320" alt="personal-invoices"> |
+| [Planner](https://github.com/or1n/or1ns-web-personal-planner) | Lists, day plan and week plan | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-planner/master/docs/screenshots/01-my-day.png" width="320" alt="personal-planner"> |
+| [Resume Builder](https://github.com/or1n/or1ns-web-personal-resume) | CV builder with A4 layout and ATS-readable output | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-resume/master/docs/screenshots/01-preview.png" width="320" alt="personal-resume"> |
+| [Invoices](https://github.com/or1n/or1ns-web-personal-invoices) | Invoices and quotes with live A4 preview and PDF | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-invoices/master/docs/screenshots/02-preview.png" width="320" alt="personal-invoices"> |
 | [Expense Splitter](https://github.com/or1n/or1ns-web-personal-splitter) | Fair trip and event cost splitting in any currency | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-splitter/main/docs/screenshots/01-expenses.png" width="320" alt="personal-splitter"> |
 | [App Inventory](https://github.com/or1n/or1ns-web-personal-app-inventory) | Inventory of installed programs with a reviewable clean-up script | _screenshot planned_ |
 | [Tray](https://github.com/or1n/or1ns-web-personal-tray) | Windows tray and one local server | _screenshot planned_ |
