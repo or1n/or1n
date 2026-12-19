@@ -62,6 +62,7 @@ A family of local web apps that each do one job, on one shared UI/UX library, wi
 <td valign="top">
 
 🖼 <b><a href="https://github.com/or1n/or1ns-web-monoframe">Monoframe site</a></b><br>Bilingual business card for a design and photography studio<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-monoframe#tray">Tray</a></b><br>Windows tray for the site on 8790 (same shared program)<br><br>
 🗄 <b><a href="https://github.com/or1n/or1ns-web-monoframe-hub">Hub</a></b><br>Saved data of this suite<br><br>
 
 </td>
@@ -90,7 +91,7 @@ One page that merged the vitals overlay and the buff watch: it reads buff icons,
 | App | What it does | How it works | How it is coded |
 | --- | --- | --- | --- |
 | MWatch | Overlay, start key, recording for Maple Watch | Hub event stream, click-through window, Raw Input | C#, .NET 10, WinUI 3, MVVM |
-| MSClassic and Personal tray | Start, stop and watch the local servers | Reads a config, runs node, restarts on change | One shared C# WinUI 3 program |
+| MSClassic, Personal and Monoframe tray | Start, stop and watch the local servers | Reads a config, runs node, restarts on change | One shared C# WinUI 3 program |
 | Batch renamer, monitor dimming | Rename files by date taken, dim monitors | Native windows, Windows APIs | C#, WinUI 3 |
 
 ![Desktop apps](docs/diagrams/desktop-apps.svg)
