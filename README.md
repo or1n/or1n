@@ -27,110 +27,56 @@ A family of local web apps that each do one job, on one shared UI/UX library, wi
 
 **Theme.** The library has two styles: `maple-pixel` (only for the MapleStory Classic web apps, MWatch and the Chrome extension) and `standard` (flat, no pixel art, for Personal and Monoframe). Both show a loading screen.
 
-![How the web apps fit together](docs/diagrams/architecture.svg)
+<p align="center"><img src="docs/diagrams/overview.svg" alt="How the three suites, the shared base, ingest, safety and backup fit together"></p>
 
-### 🍁 MSClassic: tools for the MapleStory Classic World MMORPG
-Pixel-art style, port 8770. [Hub (Wiki)](https://github.com/or1n/or1ns-web-msclassic-hub) owns the database, API and maths.
+<table>
+<tr>
+<th align="left" width="40%">🍁 MSClassic<br><sub>pixel-art theme · port 8770</sub></th>
+<th align="left" width="34%">🧰 Personal<br><sub>flat theme · port 8780</sub></th>
+<th align="left" width="26%">🖼 Monoframe<br><sub>flat theme · port 8790</sub></th>
+</tr>
+<tr>
+<td valign="top">
 
-#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/wiki.png" width="28" height="28" alt=""> MSCLASSIC · Hub (Wiki)
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/wiki.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-hub">Hub (Wiki)</a></b><br>Database, API and the Wiki: every item, buff, price and skill<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/claw.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-sin-builder">Sin Builder</a></b><br>Cheapest gear for an assassin's damage target<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/scroll.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-scroll-lab">Scroll Lab</a></b><br>Buy, scroll and resell maths<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/compass.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-market">Market</a></b><br>Player market: inflation, timing, history<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/nx.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-nx-portfolio">NX Portfolio</a></b><br>Cash items in meso and money<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/market.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-market-chromium-extension">Chrome extension</a></b><br>Reads public market pages into the hub<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-tray">Tray</a></b><br>Starts and stops the servers<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/potion.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-potion-market">Potion Market</a></b><br>Archived: potion prices per HP and MP<br><br>
 
-Database, API and the Wiki with every item, buff, price and skill.
+</td>
+<td valign="top">
 
-[Open repo →](https://github.com/or1n/or1ns-web-msclassic-hub)
+🗓 <b><a href="https://github.com/or1n/or1ns-web-personal-planner">Planner</a></b><br>Lists, day plan and week plan<br><br>
+📄 <b><a href="https://github.com/or1n/or1ns-web-personal-resume">Resume Builder</a></b><br>CV with A4 layout and ATS-readable output<br><br>
+🧾 <b><a href="https://github.com/or1n/or1ns-web-personal-invoices">Invoices</a></b><br>Invoices and quotes, live A4 preview and PDF<br><br>
+➗ <b><a href="https://github.com/or1n/or1ns-web-personal-splitter">Expense Splitter</a></b><br>Fair trip and event cost splitting<br><br>
+🗂 <b><a href="https://github.com/or1n/or1ns-web-personal-app-inventory">App Inventory</a></b><br>Installed programs and a reviewable clean-up script<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-personal-tray">Tray</a></b><br>Windows tray and one local server<br><br>
+🗄 <b><a href="https://github.com/or1n/or1ns-web-personal-hub">Hub</a></b><br>Saved data of this suite<br><br>
 
-#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/claw.png" width="28" height="28" alt=""> MSCLASSIC · Sin Builder
+</td>
+<td valign="top">
 
-Cheapest gear for an assassin's damage target.
+🖼 <b><a href="https://github.com/or1n/or1ns-web-monoframe">Monoframe site</a></b><br>Bilingual business card for a design and photography studio<br><br>
+🗄 <b><a href="https://github.com/or1n/or1ns-web-monoframe-hub">Hub</a></b><br>Saved data of this suite<br><br>
 
-[Open repo →](https://github.com/or1n/or1ns-web-msclassic-sin-builder)
+</td>
+</tr>
+</table>
 
-#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/scroll.png" width="28" height="28" alt=""> MSCLASSIC · Scroll Lab
-
-Buy, scroll and resell maths.
-
-[Open repo →](https://github.com/or1n/or1ns-web-msclassic-scroll-lab)
-
-#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/compass.png" width="28" height="28" alt=""> MSCLASSIC · Market
-
-Player market: inflation, timing and history.
-
-[Open repo →](https://github.com/or1n/or1ns-web-msclassic-market)
-
-#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/nx.png" width="28" height="28" alt=""> MSCLASSIC · NX Portfolio
-
-Cash items in meso and money.
-
-[Open repo →](https://github.com/or1n/or1ns-web-msclassic-nx-portfolio)
-
-#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/market.png" width="28" height="28" alt=""> MSCLASSIC · Chrome extension
-
-Chrome extension that reads public market pages into the hub.
-
-[Open repo →](https://github.com/or1n/or1ns-web-msclassic-market-chromium-extension)
-
-#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="28" height="28" alt=""> MSCLASSIC · Tray
-
-Windows tray that starts and stops the servers.
-
-[Open repo →](https://github.com/or1n/or1ns-web-msclassic-tray)
-
-### 🧰 Personal: everyday apps
-Flat non-pixel theme with its own loading screen, port 8780.
-
-#### 🗓 PERSONAL · Planner
-
-Lists, day plan and week plan.
-
-[Open repo →](https://github.com/or1n/or1ns-web-personal-planner)
-
-#### 📄 PERSONAL · Resume Builder
-
-CV builder with A4 layout and ATS-readable output.
-
-[Open repo →](https://github.com/or1n/or1ns-web-personal-resume)
-
-#### 🧾 PERSONAL · Invoices
-
-Invoices and quotes with live A4 preview and PDF.
-
-[Open repo →](https://github.com/or1n/or1ns-web-personal-invoices)
-
-#### ➗ PERSONAL · Expense Splitter
-
-Fair trip and event cost splitting in any currency.
-
-[Open repo →](https://github.com/or1n/or1ns-web-personal-splitter)
-
-#### 🗂 PERSONAL · App Inventory
-
-Inventory of installed programs with a reviewable clean-up script.
-
-[Open repo →](https://github.com/or1n/or1ns-web-personal-app-inventory)
-
-#### <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="28" height="28" alt=""> PERSONAL · Tray
-
-Windows tray and one local server.
-
-[Open repo →](https://github.com/or1n/or1ns-web-personal-tray)
-
-### 🖼 Monoframe: studio site
-Flat non-pixel theme with a loading screen, port 8790.
-
-#### 🖼 MONOFRAME · Monoframe site
-
-Bilingual business card for a design and photography studio.
-
-[Open repo →](https://github.com/or1n/or1ns-web-monoframe)
-
-### 🔗 Shared base
-[Shared UI/UX library](https://github.com/or1n/or1ns-web-shared): design tokens, loader, tables, cursor, keep-position and the suite server. Data repos [or1ns-web-personal-hub](https://github.com/or1n/or1ns-web-personal-hub) and [or1ns-web-monoframe-hub](https://github.com/or1n/or1ns-web-monoframe-hub) hold saved suite data.
+Umbrella repo with every app as a pointer: [or1ns-web-apps](https://github.com/or1n/or1ns-web-apps). Shared base: [or1ns-web-shared](https://github.com/or1n/or1ns-web-shared).
 
 ### How it works
-![Server holds vs browser holds](docs/diagrams/server-vs-browser.svg)
-![Ingest flow](docs/diagrams/ingest-flow.svg)
-![Safety measures](docs/diagrams/safety.svg)
-![Backup, export and import](docs/diagrams/backup-export-import.svg)
-![Three suites](docs/diagrams/suites.svg)
+
+- **Server holds, browser draws.** Data, API and all maths run on the server in plain Node (`node:http`, `node:sqlite`, `node:crypto`), in pure modules under `formulas/` with a `node:test` file next to each. No Python, no framework, no build step. Pages only sort, filter and draw.
+- **Ingest.** The extension reads public pages and posts declared fields only. The hub checks size, origin and rate, matches each row on the game `item_id` through `resolveItem()`, and parks anything unmatched in an unresolved queue. SQL uses bound parameters, never `SELECT *`.
+- **Safety.** Loopback only, strict CSP with Trusted Types, lit-html as the only way to draw, captured data treated as hostile, a blocking ladder (warning, 5 min, 10 min, 30 min, 24 h, 7 days), secret scan before every commit, and ratchets that keep type errors, lint, raw HTML and secrets at zero.
+- **Backup and export.** `VACUUM INTO` in a worker thread, scrub and integrity check, a restore check that counts for 7 days, a one-file export, and per-app prefs documents where the newest copy wins.
+- **Base and suites.** One shared library ([or1ns-web-shared](https://github.com/or1n/or1ns-web-shared)) gives all three suites the same tokens, components, suite server and guard. MSClassic uses the `maple-pixel` style (with MWatch and the extension); Personal and Monoframe use the flat `standard` style. Each has a loading ring with percent, time left and what is being read.
 
 ### How the maths is calculated
 All maths runs on the server in plain Node (`node:http`, `node:sqlite`, `node:crypto`), in pure modules under `formulas/` with `node:test` next to each one. No Python. Apps only draw the answers.
