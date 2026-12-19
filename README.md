@@ -30,27 +30,27 @@ A family of local web apps that each do one job, on one shared UI/UX library, wi
 ![How the web apps fit together](docs/diagrams/architecture.svg)
 
 ### 🍁 MSClassic: tools for the MapleStory Classic World MMORPG
-Pixel-art style, port 8770. Hub (Wiki) (public after history clean-up) owns the database, API and maths.
+Pixel-art style, port 8770. [Hub (Wiki)](https://github.com/or1n/or1ns-web-msclassic-hub) owns the database, API and maths.
 
 | App | What it does | Screenshot |
 | --- | --- | --- |
-| Hub (Wiki) (public after history clean-up) | Database, API and the Wiki with every item, buff, price and skill | _screenshot planned_ |
-| [Sin Builder](https://github.com/or1n/or1ns-web-msclassic-sin-builder) | Cheapest gear for an assassin's damage target | _screenshot planned_ |
-| [Scroll Lab](https://github.com/or1n/or1ns-web-msclassic-scroll-lab) | Buy, scroll and resell maths | _screenshot planned_ |
-| [Market](https://github.com/or1n/or1ns-web-msclassic-market) | Player market: inflation, timing and history | _screenshot planned_ |
-| NX Portfolio (public after history clean-up) | Cash items in meso and money | _screenshot planned_ |
-| [Chrome extension](https://github.com/or1n/or1ns-web-msclassic-market-chromium-extension) | Chrome extension that reads public market pages into the hub | _screenshot planned_ |
-| [Tray](https://github.com/or1n/or1ns-web-msclassic-tray) | Windows tray that starts and stops the servers | _screenshot planned_ |
+| [Hub (Wiki)](https://github.com/or1n/or1ns-web-msclassic-hub) | Database, API and the Wiki with every item, buff, price and skill | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-hub/main/docs/screenshots/01-items.png" width="320" alt="msclassic-hub"> |
+| [Sin Builder](https://github.com/or1n/or1ns-web-msclassic-sin-builder) | Cheapest gear for an assassin's damage target | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-sin-builder/main/docs/screenshots/01-builder.png" width="320" alt="msclassic-sin-builder"> |
+| [Scroll Lab](https://github.com/or1n/or1ns-web-msclassic-scroll-lab) | Buy, scroll and resell maths | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-scroll-lab/main/docs/screenshots/01-character.png" width="320" alt="msclassic-scroll-lab"> |
+| [Market](https://github.com/or1n/or1ns-web-msclassic-market) | Player market: inflation, timing and history | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-market/main/docs/screenshots/01-inflation.png" width="320" alt="msclassic-market"> |
+| [NX Portfolio](https://github.com/or1n/or1ns-web-msclassic-nx-portfolio) | Cash items in meso and money | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-nx-portfolio/main/docs/screenshots/01-hero.png" width="320" alt="msclassic-nx-portfolio"> |
+| [Chrome extension](https://github.com/or1n/or1ns-web-msclassic-market-chromium-extension) | Chrome extension that reads public market pages into the hub | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-market-chromium-extension/main/docs/screenshots/01-panel.png" width="320" alt="msclassic-market-chromium-extension"> |
+| [Tray](https://github.com/or1n/or1ns-web-msclassic-tray) | Windows tray that starts and stops the servers | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-msclassic-tray/main/docs/screenshots/01-menu.png" width="320" alt="msclassic-tray"> |
 
 ### 🧰 Personal: everyday apps
 Flat non-pixel theme with its own loading screen, port 8780.
 
 | App | What it does | Screenshot |
 | --- | --- | --- |
-| [Planner](https://github.com/or1n/or1ns-web-personal-planner) | Lists, day plan and week plan | _screenshot planned_ |
-| Resume Builder (public after history clean-up) | CV builder with A4 layout and ATS-readable output | _screenshot planned_ |
-| [Invoices](https://github.com/or1n/or1ns-web-personal-invoices) | Invoices and quotes with live A4 preview and PDF | _screenshot planned_ |
-| [Expense Splitter](https://github.com/or1n/or1ns-web-personal-splitter) | Fair trip and event cost splitting in any currency | _screenshot planned_ |
+| [Planner](https://github.com/or1n/or1ns-web-personal-planner) | Lists, day plan and week plan | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-planner/main/docs/screenshots/01-my-day.png" width="320" alt="personal-planner"> |
+| [Resume Builder](https://github.com/or1n/or1ns-web-personal-resume) | CV builder with A4 layout and ATS-readable output | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-resume/main/docs/screenshots/01-preview.png" width="320" alt="personal-resume"> |
+| [Invoices](https://github.com/or1n/or1ns-web-personal-invoices) | Invoices and quotes with live A4 preview and PDF | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-invoices/main/docs/screenshots/02-preview.png" width="320" alt="personal-invoices"> |
+| [Expense Splitter](https://github.com/or1n/or1ns-web-personal-splitter) | Fair trip and event cost splitting in any currency | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-personal-splitter/main/docs/screenshots/01-expenses.png" width="320" alt="personal-splitter"> |
 | [App Inventory](https://github.com/or1n/or1ns-web-personal-app-inventory) | Inventory of installed programs with a reviewable clean-up script | _screenshot planned_ |
 | [Tray](https://github.com/or1n/or1ns-web-personal-tray) | Windows tray and one local server | _screenshot planned_ |
 
@@ -59,12 +59,10 @@ Flat non-pixel theme with a loading screen, port 8790.
 
 | App | What it does | Screenshot |
 | --- | --- | --- |
-| [Monoframe site](https://github.com/or1n/or1ns-web-monoframe) | Bilingual business card for a design and photography studio | _screenshot planned_ |
+| [Monoframe site](https://github.com/or1n/or1ns-web-monoframe) | Bilingual business card for a design and photography studio | <img src="https://raw.githubusercontent.com/or1n/or1ns-web-monoframe/main/docs/screenshots/02-work.png" width="320" alt="monoframe"> |
 
 ### 🔗 Shared base
-Shared UI/UX library (public after history clean-up): design tokens, loader, tables, cursor, keep-position and the suite server. Data repos `or1ns-web-personal-hub` and `or1ns-web-monoframe-hub` hold saved suite data (public after history clean-up).
-
-Public after history clean-up means the repo goes public once its history is free of game art, scraped data and personal details.
+[Shared UI/UX library](https://github.com/or1n/or1ns-web-shared): design tokens, loader, tables, cursor, keep-position and the suite server. Data repos [or1ns-web-personal-hub](https://github.com/or1n/or1ns-web-personal-hub) and [or1ns-web-monoframe-hub](https://github.com/or1n/or1ns-web-monoframe-hub) hold saved suite data.
 
 ### How it works
 ![Server holds vs browser holds](docs/diagrams/server-vs-browser.svg)
@@ -98,7 +96,7 @@ About 1,270 commits across 17 of my repos between 4 and 18 Dec 2026, counted wit
 
 ## 🔜 Next
 - **Self-hosting:** running the web apps on my own NAS and domain
-- **Screenshots** for every repo (dark, transparent) and making the remaining repos public after their history clean-up
+- **Screenshots** for every repo (dark, transparent)
 
 ## 🧭 Timeline
 
