@@ -25,7 +25,7 @@ I work across graphic design, photography, CAD/BIM, data engineering, automation
 
 A family of local web apps that each do one job, on one shared UI/UX library, with a server per suite (plain Node, built-ins only) and no framework or build step. Umbrella repo: [or1ns-web-apps](https://github.com/or1n/or1ns-web-apps). Start there for the code map, diagrams and checks.
 
-**Theme.** The library has two styles: `maple-pixel` (only for the MapleStory Classic web apps, MWatch and the Chrome extension) and `standard` (flat, no pixel art, for Personal and Monoframe). Both show a loading screen.
+**Theme.** The library has one theme per suite (MSClassic, Personal, Monoframe; colours, density, motion and width set through documented tokens and a settings panel) and two styles: `maple-pixel` (only for the MapleStory Classic web apps, MWatch and the Chrome extension) and `standard` (flat, no pixel art, for Personal and Monoframe). Both show a loading screen.
 
 <p align="center"><img src="docs/diagrams/overview.svg" alt="How the three suites, the shared base, ingest, safety and backup fit together"></p>
 
