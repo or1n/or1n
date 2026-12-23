@@ -45,6 +45,8 @@ A family of local web apps that each do one job, on one shared UI/UX library, wi
 <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/nx.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-nx-portfolio">NX Portfolio</a></b><br>Cash items in meso and money<br><br>
 <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/market.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-market-chromium-extension">Chrome extension</a></b><br>Reads public market pages into the hub<br><br>
 <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-tray">Tray</a></b><br>Starts and stops the servers<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/haste.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-maple-watch">Maple Watch</a></b><br>Buff, HP, MP and EXP alerts and an overlay you design, from one shared screen<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/haste.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-mwatch">MWatch</a></b><br>Windows companion of Maple Watch: draws the overlay, plays the sounds<br><br>
 
 </td>
 <td valign="top">
@@ -82,14 +84,14 @@ Umbrella repo with every app as a pointer: [or1ns-web-apps](https://github.com/o
 All maths runs on the server in plain Node (`node:http`, `node:sqlite`, `node:crypto`), in pure modules under `formulas/` with `node:test` next to each one. No Python. Apps only draw the answers.
 
 ### Maple Watch
-One page that merged the vitals overlay and the buff watch: it reads buff icons, countdown digits and HP, MP, EXP from the game window you share and alerts before a buff runs out. **MWatch** is its Windows companion (overlay, start key, recording). Pixels only, never the game process.
+One page reads the game window you choose to share: buff icons and their countdowns, HP, MP, EXP and the map. It alerts before a buff runs out or a gauge runs low, and lets you design the panel drawn over the game (backgrounds and bar styles after the game's own windows, spacing, buff row), with named profiles. **[MWatch](https://github.com/or1n/or1ns-web-msclassic-mwatch)** draws it over the game and plays the sounds; without MWatch the browser does both. Pixels only, never the game process. Code: **[Maple Watch](https://github.com/or1n/or1ns-web-msclassic-maple-watch)**.
 
 ![Maple Watch](docs/diagrams/maple-watch.svg)
 
 ### Desktop apps (first version)
 | App | What it does | How it works | How it is coded |
 | --- | --- | --- | --- |
-| MWatch | Overlay, start key, recording for Maple Watch | Hub event stream, click-through window, Raw Input | C#, .NET 10, WinUI 3, MVVM |
+| MWatch | Draws the Maple Watch overlay and alerts, plays the sounds, hotkeys, tray | Listens to the hub's event stream, click-through window drawn with GDI+, the same layout maths as the web page checked against shared vectors | C# on .NET 10, WinUI 3, MVVM, source-generated JSON, `LibraryImport`; [own repository](https://github.com/or1n/or1ns-web-msclassic-mwatch) |
 | MSClassic, Personal and Monoframe tray | Start, stop and watch the local servers | Reads a config, runs node, restarts on change | One shared C# WinUI 3 program |
 | Batch renamer, monitor dimming | Rename files by date taken, dim monitors | Native windows, Windows APIs | C#, WinUI 3 |
 
