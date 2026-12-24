@@ -67,7 +67,7 @@ Local web apps that each do one job, on one shared UI library, with one small se
 </tr>
 </table>
 
-## ⚙️ How they are built
+## 🔧 How they are built
 
 <p align="center"><img src="docs/diagrams/overview.svg" alt="How the three suites, the shared base, ingest, safety and backup fit together"></p>
 
