@@ -9,7 +9,7 @@ I work across graphic design, photography, CAD/BIM, data engineering, automation
   <img src="https://img.shields.io/badge/CAD-certified%20%28basic%20to%20expert%29-2b6cb0" alt="CAD certified">
   <img src="https://img.shields.io/badge/Revit-families%20%26%20Dynamo-0696d7" alt="Revit and Dynamo">
   <img src="https://img.shields.io/badge/Adobe-Creative%20Cloud-da1f26" alt="Adobe Creative Cloud">
-  <img src="https://img.shields.io/badge/Photography-Canon/ Nikon/ Lyca/ Pentax/ Sony-1f1f1f?logo=capture-one&logoColor=white" alt="Photography">
+  <img src="https://img.shields.io/badge/Photography-Canon/ Nikon/ Leica/ Pentax/ Sony-1f1f1f?logo=capture-one&logoColor=white" alt="Photography">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
@@ -19,15 +19,11 @@ I work across graphic design, photography, CAD/BIM, data engineering, automation
   <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
 </p>
 
-> **How this is made.** I'm a software developer (or1n). I build and learn in the open and use AI coding assistants, mainly Claude (Anthropic), to draft, review and explain code. I design, test and decide every change myself. This is stated openly.
+[Web apps](#-web-apps) · [How they are built](#-how-they-are-built) · [Skills](#-skills) · [Timeline](#-timeline)
 
-## 🛠 Current work: the web apps
+## 🛠 Web apps
 
-A family of local web apps that each do one job, on one shared UI/UX library, with a server per suite (plain Node, built-ins only) and no framework or build step. Umbrella repo: [or1ns-web-apps](https://github.com/or1n/or1ns-web-apps). Start there for the code map, diagrams and checks.
-
-**Theme.** The library has one theme per suite (MSClassic, Personal, Monoframe; colours, density, motion and width set through documented tokens and a settings panel) and two styles: `maple-pixel` (only for the MapleStory Classic web apps, MWatch and the Chrome extension) and `standard` (flat, no pixel art, for Personal and Monoframe). Both show a loading screen.
-
-<p align="center"><img src="docs/diagrams/overview.svg" alt="How the three suites, the shared base, ingest, safety and backup fit together"></p>
+Local web apps that each do one job, on one shared UI library, with one small server per suite. Start at [or1ns-web-apps](https://github.com/or1n/or1ns-web-apps).
 
 <table>
 <tr>
@@ -55,6 +51,7 @@ A family of local web apps that each do one job, on one shared UI/UX library, wi
 📄 <b><a href="https://github.com/or1n/or1ns-web-personal-resume">Resume Builder</a></b><br>CV with A4 layout and ATS-readable output<br><br>
 🧾 <b><a href="https://github.com/or1n/or1ns-web-personal-invoices">Invoices</a></b><br>Invoices and quotes, live A4 preview and PDF<br><br>
 ➗ <b><a href="https://github.com/or1n/or1ns-web-personal-splitter">Expense Splitter</a></b><br>Fair trip and event cost splitting<br><br>
+🏠 <b><a href="https://github.com/or1n/or1ns-web-personal-home-inventory">Home Inventory</a></b><br>Where everything is, with photos and QR labels<br><br>
 🗂 <b><a href="https://github.com/or1n/or1ns-web-personal-app-inventory">App Inventory</a></b><br>Installed programs and a reviewable clean-up script<br><br>
 <img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-personal-tray">Tray</a></b><br>Windows tray and one local server<br><br>
 🗄 <b><a href="https://github.com/or1n/or1ns-web-personal-hub">Hub</a></b><br>Saved data of this suite<br><br>
@@ -63,51 +60,70 @@ A family of local web apps that each do one job, on one shared UI/UX library, wi
 <td valign="top">
 
 🖼 <b><a href="https://github.com/or1n/or1ns-web-monoframe">Monoframe site</a></b><br>Bilingual business card for a design and photography studio<br><br>
-<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-monoframe#tray">Tray</a></b><br>Windows tray for the site on 8790 (same shared program)<br><br>
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/buff.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-monoframe">Tray</a></b><br>Windows tray for the site on 8790 (same shared program)<br><br>
 🗄 <b><a href="https://github.com/or1n/or1ns-web-monoframe-hub">Hub</a></b><br>Saved data of this suite<br><br>
 
 </td>
 </tr>
 </table>
 
-Umbrella repo with every app as a pointer: [or1ns-web-apps](https://github.com/or1n/or1ns-web-apps). Shared base: [or1ns-web-shared](https://github.com/or1n/or1ns-web-shared).
+## ⚙️ How they are built
 
-### How it works
+<p align="center"><img src="docs/diagrams/overview.svg" alt="How the three suites, the shared base, ingest, safety and backup fit together"></p>
 
-- **Server holds, browser draws.** Data, API and all maths run on the server in plain Node (`node:http`, `node:sqlite`, `node:crypto`), in pure modules under `formulas/` with a `node:test` file next to each. No Python, no framework, no build step. Pages only sort, filter and draw.
-- **Ingest.** The extension reads public pages and posts declared fields only. The hub checks size, origin and rate, matches each row on the game `item_id` through `resolveItem()`, and parks anything unmatched in an unresolved queue. SQL uses bound parameters, never `SELECT *`.
-- **Safety.** Loopback only, strict CSP with Trusted Types, lit-html as the only way to draw, captured data treated as hostile, a blocking ladder (warning, 5 min, 10 min, 30 min, 24 h, 7 days), secret scan before every commit, and ratchets that keep type errors, lint, raw HTML and secrets at zero.
-- **Backup and export.** `VACUUM INTO` in a worker thread, scrub and integrity check, a restore check that counts for 7 days, a one-file export, and per-app prefs documents where the newest copy wins.
-- **Base and suites.** One shared library ([or1ns-web-shared](https://github.com/or1n/or1ns-web-shared)) gives all three suites the same tokens, components, suite server and guard. MSClassic uses the `maple-pixel` style (with MWatch and the extension); Personal and Monoframe use the flat `standard` style. Each has a loading ring with percent, time left and what is being read.
+| Layer | How |
+| --- | --- |
+| **Front end** | Plain ES modules drawn with lit-html; no framework, no build step |
+| **Back end** | Plain Node 26 (`node:http`, `node:sqlite`, `node:crypto`): the server holds the data and does the maths, the page draws |
+| **Data** | SQLite with bound parameters, or versioned JSON files with atomic writes and conflict checks |
+| **Speed** | Long-cached fingerprinted files, ETag (304), gzip and brotli, memoised heavy answers |
+| **Safety** | This PC only, strict Content-Security-Policy with Trusted Types, rate limits with timed blocks, captured data treated as hostile |
+| **Backup** | `VACUUM INTO` in a worker thread, integrity and restore checks, one-file export |
+| **Quality** | Tests beside the code; type, lint, raw-HTML and secret checks before every release |
+| **Desktop** | C# on .NET with WinUI 3: the trays and MWatch |
 
-### How the maths is calculated
-All maths runs on the server in plain Node (`node:http`, `node:sqlite`, `node:crypto`), in pure modules under `formulas/` with `node:test` next to each one. No Python. Apps only draw the answers.
+<details>
+<summary><b>Maple Watch: from a shared screen to an overlay</b></summary>
+<br>
 
-### Maple Watch
-One page reads the game window you choose to share: buff icons and their countdowns, HP, MP, EXP and the map. It alerts before a buff runs out or a gauge runs low, and lets you design the panel drawn over the game (backgrounds and bar styles after the game's own windows, spacing, buff row), with named profiles. **[MWatch](https://github.com/or1n/or1ns-web-msclassic-mwatch)** draws it over the game and plays the sounds; without MWatch the browser does both. Pixels only, never the game process. Code: **[Maple Watch](https://github.com/or1n/or1ns-web-msclassic-maple-watch)**.
+<p><img src="docs/diagrams/maple-watch.svg" alt="How Maple Watch works"></p>
 
-![Maple Watch](docs/diagrams/maple-watch.svg)
+</details>
 
-### Desktop apps (first version)
-| App | What it does | How it works | How it is coded |
-| --- | --- | --- | --- |
-| MWatch | Draws the Maple Watch overlay and alerts, plays the sounds, hotkeys, tray | Listens to the hub's event stream, click-through window drawn with GDI+, the same layout maths as the web page checked against shared vectors | C# on .NET 10, WinUI 3, MVVM, source-generated JSON, `LibraryImport`; [own repository](https://github.com/or1n/or1ns-web-msclassic-mwatch) |
-| MSClassic, Personal and Monoframe tray | Start, stop and watch the local servers | Reads a config, runs node, restarts on change | One shared C# WinUI 3 program |
-| Batch renamer, monitor dimming | Rename files by date taken, dim monitors | Native windows, Windows APIs | C#, WinUI 3 |
+<details>
+<summary><b>Desktop apps</b></summary>
+<br>
 
-![Desktop apps](docs/diagrams/desktop-apps.svg)
+<p><img src="docs/diagrams/desktop-apps.svg" alt="How the desktop apps work"></p>
 
-### App Inventory: PowerShell or Python
-PowerShell ships with Windows and reads the registry and winget directly, so nothing is installed; Python parses and tests more nicely but needs a runtime and wrappers. I chose PowerShell for the collector and plain Node for everything else.
+</details>
 
-### Contributions since 4 Dec 2026
-About 1,270 commits across 17 of my repos between 4 and 18 Dec 2026, counted with `git log` on my machine (static note, not live).
+## 🧰 Skills
 
-## 🔜 Next
-- **Self-hosting:** running the web apps on my own NAS and domain
-- **Screenshots** for every repo (dark, transparent)
+- **Full stack and design:** web (HTML, CSS, JavaScript, TypeScript, design systems, Node.js servers and APIs), Windows and WinUI apps (C#, .NET), mobile (Android, root and security research), UI/UX and graphic design, Adobe Creative Cloud, photography and more
+- **Data engineering and databases:** SQL, SQLite, MySQL, Autodesk Vault Data Management, Revit and Dynamo data workflows and more
+- **Tools:** SSH, MCP servers, git and GitHub, Node.js, C# and .NET, PowerShell, AutoHotkey, Docker, WSL
+- **CAD and BIM:** Autodesk Revit (families, nested families, Dynamo), AutoCAD (3D design and scripting)
+- **Automation and reverse engineering:** userscripts, bots, Cheat Engine (Lua), memory scanning, function hooking, packet analysis
+- **Hardware:** Arduino, sensors, smart home, 3D modelling and printing
+- **Systems:** Microsoft ecosystem since 1998, Linux and WSL, self-hosted NAS, web hosting
+
+<details>
+<summary><b>Languages and dev tools</b></summary>
+<br>
+
+- **Currently:** JavaScript (Node.js), C#, Python, C, TypeScript, HTML, CSS, SQL (SQLite), PowerShell, XAML, JSON, YAML
+- **Earlier:** C++, Java, ActionScript, Assembler, Lua, VBA, AutoHotkey
+
+**Dev tools:** Python 3.14, Node.js (nvm for Windows), .NET 10 and 8, VS Code Insiders, PowerShell 7, Git, GitHub CLI, CMake, Docker Desktop, WSL, AutoHotkey.
+
+</details>
 
 ## 🧭 Timeline
+
+<details>
+<summary><b>2002 to now</b></summary>
+<br>
 
 | Period | What |
 |---|---|
@@ -122,19 +138,11 @@ About 1,270 commits across 17 of my repos between 4 and 18 Dec 2026, counted wit
 | **2005 – 2009** | Flash games: side-scrolling 2D action, survival and fighting games in ActionScript. Own sprites, and functions for walking, jumping, items, inventory, health and combat |
 | **2002 – 2013** | Game automation and reverse engineering: Cheat Engine CT tables and codes, memory scanning, pointer chains, code injection, code caves, function hooking, x86 assembly patching, packet analysis, Lua scripting, hotkeys, macros, bots and in-game overlays for buffs and cooldowns |
 
-## 🧰 Skills
+</details>
 
-- **Full stack and design:** web (HTML, CSS, JavaScript, TypeScript, design systems, Node.js servers and APIs), Windows and WinUI apps (C#, .NET), mobile (Android, root and security research), UI/UX and graphic design, Adobe Creative Cloud, photography and more
-- **Data engineering and databases:** SQL, SQLite, MySQL, Autodesk Vault Data Management, Revit and Dynamo data workflows and more
-- **Tools:** SSH, MCP servers, git and GitHub, Node.js, C# and .NET, PowerShell, AutoHotkey, Docker, WSL
-- **CAD and BIM:** Autodesk Revit (families, nested families, Dynamo), AutoCAD (3D design and scripting)
-- **Automation and reverse engineering:** userscripts, bots, Cheat Engine (Lua), memory scanning, function hooking, packet analysis
-- **Hardware:** Arduino, sensors, smart home, 3D modelling and printing
-- **Systems:** Microsoft ecosystem since 1998, Linux and WSL, self-hosted NAS, web hosting
+## 🔜 Next
 
-## 🗣 Languages I use
-- **Currently:** JavaScript (Node.js), C#, Python, C, TypeScript, HTML, CSS, SQL (SQLite), PowerShell, XAML, JSON, YAML
-- **Earlier:** C++, Java, ActionScript, Assembler, Lua, VBA, AutoHotkey
+- **Self-hosting:** running the web apps on my own NAS and domain
 
-## 🧩 Dev tools I use
-Python 3.14, Node.js (nvm for Windows), .NET 10 and 8, VS Code Insiders, PowerShell 7, Git, GitHub CLI, CMake, Docker Desktop, WSL, AutoHotkey.
+> [!NOTE]
+> **How this is made.** I'm a software developer (or1n). I build and learn in the open and use AI coding assistants, mainly Claude (Anthropic), to draft, review and explain code. I design, test and decide every change myself.
