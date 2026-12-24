@@ -144,5 +144,7 @@ Local web apps that each do one job, on one shared UI library, with one small se
 
 - **Self-hosting:** running the web apps on my own NAS and domain
 
+MapleStory art and names belong to Nexon; these are fan projects, not affiliated. Code is under the [Apache License 2.0](LICENSE).
+
 > [!NOTE]
 > **How this is made.** I'm a software developer (or1n). I build and learn in the open and use AI coding assistants, mainly Claude (Anthropic), to draft, review and explain code. I design, test and decide every change myself.
