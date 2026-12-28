@@ -156,19 +156,9 @@ Local web apps that each do one job, on one shared UI library, with one small se
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top">
-
-🗄 <b><a href="https://github.com/or1n/or1ns-web-monoframe-hub">Hub</a></b><br>The place for this suite's saved data. The data itself stays on your own PC, not in the repository
-
-</td>
-<td width="33%" valign="top">
+<td width="100%" valign="top">
 
 🖼 <b><a href="https://github.com/or1n/or1ns-web-monoframe">Monoframe site</a></b><br>A one-page site in English and Dutch for a design and photography studio, with selected work and experience. Light and dark, save as vCard and a clean A4 print
-
-</td>
-<td width="33%" valign="top">
-
-<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/tray-monoframe.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-monoframe">Tray</a></b><br>Windows tray that starts, stops and watches the local server. One shared program for all three suites, restarting the server after a crash or a file change
 
 </td>
 </tr>
