@@ -146,7 +146,7 @@ Local web apps that each do one job, on one shared UI library, with one small se
 </td>
 <td width="33%" valign="top">
 
-
+🔨 <b><a href="https://github.com/or1n/or1ns-web-personal-workshop">Workshop</a></b><br>Things to build and 3D print: plans and part lists beside a 3D model with build steps and animations
 
 </td>
 </tr>
