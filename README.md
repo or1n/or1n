@@ -178,7 +178,7 @@ Local web apps that each do one job, on one shared UI library, with one small se
 
 ## 🔧 How they are built
 
-<p align="center"><img src="docs/diagrams/system.svg" width="100%" alt="System architecture of the three suites: inputs, clients, suite servers and persistence, with how they are coded"></p>
+<p align="center"><img src="docs/diagrams/system.svg" width="100%" alt="System architecture of the four suites: inputs, clients, suite servers and persistence, with how they are coded"></p>
 
 ## 🧭 Timeline
 

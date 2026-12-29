@@ -1,25 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1086 930" width="1086" height="930" role="img" aria-label="Inputs flow into the clients of the MSClassic, Personal and Monoframe suites; each suite has its own Node server, built on a shared base, with its own data store and backups." font-family="Segoe UI, system-ui, -apple-system, Arial, sans-serif">
-<title>System architecture: three suites on one shared base</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1102 1036" width="1102" height="1036" role="img" aria-label="Inputs flow into the clients of the MSClassic, Personal, MONO Backoffice and Monoframe suites; each suite has its own Node server, built on a shared base, with its own data store and backups." font-family="Segoe UI, system-ui, -apple-system, Arial, sans-serif">
+<title>System architecture: four suites on one shared base</title>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa7b4"/></marker></defs>
-<rect width="1086" height="930" rx="14" fill="#0d1117"/>
-<text x="30" y="36" fill="#f0f6fc" font-size="19" font-weight="700">System architecture: three suites on one shared base</text>
+<rect width="1102" height="1036" rx="14" fill="#0d1117"/>
+<text x="30" y="36" fill="#f0f6fc" font-size="19" font-weight="700">System architecture: four suites on one shared base</text>
 <text x="30" y="58" fill="#8b949e" font-size="13">Local-first web apps with server-side logic, a browser extension and native Windows companions</text>
 <text x="30" y="114" fill="#8b949e" font-size="12" font-weight="700">INPUTS</text>
 <text x="284" y="114" fill="#8b949e" font-size="12" font-weight="700">CLIENTS</text>
-<text x="586" y="114" fill="#8b949e" font-size="12" font-weight="700">SUITE SERVERS</text>
-<text x="857" y="114" fill="#8b949e" font-size="12" font-weight="700">PERSISTENCE</text>
+<text x="594" y="114" fill="#8b949e" font-size="12" font-weight="700">SUITE SERVERS</text>
+<text x="873" y="114" fill="#8b949e" font-size="12" font-weight="700">PERSISTENCE</text>
 <path d="M216 166L284 166" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
 <path d="M216 272L284 272" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
 <path d="M216 484L284 484" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
-<path d="M216 598L284 598" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
-<path d="M510 166L572 166L572 262L586 262" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
-<path d="M510 272L586 272" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
-<path d="M510 378L572 378L572 282L586 282" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
-<path d="M510 484L586 484" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
-<path d="M510 598L586 598" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
-<path d="M805 272L857 272" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
-<path d="M805 484L857 484" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
-<path d="M956.5 522L956.5 560" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M216 704L284 704" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M510 598L594 598" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M813 598L859 598L859 489L873 489" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M510 166L580 166L580 262L594 262" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M510 272L594 272" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M510 378L580 378L580 282L594 282" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M510 484L594 484" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M510 704L594 704" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M813 272L873 272" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M813 484L859 484L859 479L873 479" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M972.5 522L972.5 560" fill="none" stroke="#9aa7b4" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a)"/>
 <rect x="30" y="128" width="186" height="76" rx="8" fill="#161b22" stroke="#f778ba" stroke-width="1.6"/>
 <text x="42" y="151" fill="#f0f6fc" font-size="13.5" font-weight="700">Public market pages</text>
 <text x="42" y="173" fill="#8b949e" font-size="12">untrusted input,</text>
@@ -32,9 +34,9 @@
 <text x="42" y="469" fill="#f0f6fc" font-size="13.5" font-weight="700">File imports</text>
 <text x="42" y="491" fill="#8b949e" font-size="12">bank CSV, PDF, DXF:</text>
 <text x="42" y="507" fill="#8b949e" font-size="12">parsed and de-duplicated</text>
-<rect x="30" y="568" width="186" height="60" rx="8" fill="#161b22" stroke="#f778ba" stroke-width="1.6"/>
-<text x="42" y="591" fill="#f0f6fc" font-size="13.5" font-weight="700">Visitors</text>
-<text x="42" y="613" fill="#8b949e" font-size="12">English and Dutch</text>
+<rect x="30" y="674" width="186" height="60" rx="8" fill="#161b22" stroke="#f778ba" stroke-width="1.6"/>
+<text x="42" y="697" fill="#f0f6fc" font-size="13.5" font-weight="700">Visitors</text>
+<text x="42" y="719" fill="#8b949e" font-size="12">English and Dutch</text>
 <rect x="284" y="128" width="226" height="76" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.6"/>
 <text x="296" y="151" fill="#f0f6fc" font-size="13.5" font-weight="700">Chrome extension</text>
 <text x="296" y="173" fill="#8b949e" font-size="12">Manifest V3, service worker,</text>
@@ -49,47 +51,55 @@
 <text x="296" y="401" fill="#8b949e" font-size="12">overlay, hotkeys, lifecycle</text>
 <rect x="284" y="446" width="226" height="76" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.6"/>
 <text x="296" y="469" fill="#f0f6fc" font-size="13.5" font-weight="700">Personal web apps</text>
-<text x="296" y="491" fill="#8b949e" font-size="12">planning, invoicing, finance,</text>
+<text x="296" y="491" fill="#8b949e" font-size="12">planning, finance,</text>
 <text x="296" y="507" fill="#8b949e" font-size="12">inventory, documents</text>
 <rect x="284" y="560" width="226" height="76" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.6"/>
-<text x="296" y="583" fill="#f0f6fc" font-size="13.5" font-weight="700">Monoframe site</text>
-<text x="296" y="605" fill="#8b949e" font-size="12">responsive, print CSS,</text>
-<text x="296" y="621" fill="#8b949e" font-size="12">vCard export</text>
-<rect x="586" y="234" width="219" height="76" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
-<text x="598" y="257" fill="#f0f6fc" font-size="13.5" font-weight="700">MSClassic hub</text>
-<text x="598" y="279" fill="#8b949e" font-size="12">REST JSON API, SSE,</text>
-<text x="598" y="295" fill="#8b949e" font-size="12">domain maths, job queue</text>
-<rect x="586" y="446" width="219" height="76" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
-<text x="598" y="469" fill="#f0f6fc" font-size="13.5" font-weight="700">Personal server</text>
-<text x="598" y="491" fill="#8b949e" font-size="12">apps mounted by path,</text>
-<text x="598" y="507" fill="#8b949e" font-size="12">profiles, server-side rules</text>
-<rect x="586" y="568" width="219" height="60" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
-<text x="598" y="591" fill="#f0f6fc" font-size="13.5" font-weight="700">Monoframe server</text>
-<text x="598" y="613" fill="#8b949e" font-size="12">static delivery</text>
-<rect x="586" y="666" width="219" height="76" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
-<text x="598" y="689" fill="#f0f6fc" font-size="13.5" font-weight="700">Shared base</text>
-<text x="598" y="711" fill="#8b949e" font-size="12">design tokens, UI components,</text>
-<text x="598" y="727" fill="#8b949e" font-size="12">suite server, request guard</text>
-<rect x="857" y="234" width="199" height="76" rx="8" fill="#161b22" stroke="#f0883e" stroke-width="1.6"/>
-<text x="869" y="257" fill="#f0f6fc" font-size="13.5" font-weight="700">SQLite (WAL)</text>
-<text x="869" y="279" fill="#8b949e" font-size="12">prepared statements,</text>
-<text x="869" y="295" fill="#8b949e" font-size="12">one record per item id</text>
-<rect x="857" y="446" width="199" height="76" rx="8" fill="#161b22" stroke="#f0883e" stroke-width="1.6"/>
-<text x="869" y="469" fill="#f0f6fc" font-size="13.5" font-weight="700">JSON and SQLite</text>
-<text x="869" y="491" fill="#8b949e" font-size="12">atomic writes, versioning,</text>
-<text x="869" y="507" fill="#8b949e" font-size="12">AES-256-GCM for secrets</text>
-<rect x="857" y="560" width="199" height="76" rx="8" fill="#161b22" stroke="#f0883e" stroke-width="1.6"/>
-<text x="869" y="583" fill="#f0f6fc" font-size="13.5" font-weight="700">Backup and export</text>
-<text x="869" y="605" fill="#8b949e" font-size="12">VACUUM INTO, integrity</text>
-<text x="869" y="621" fill="#8b949e" font-size="12">and restore checks</text>
-<rect x="30" y="770" width="1026" height="108" rx="8" fill="#161b22" stroke="#30363d"/>
-<text x="42" y="792" fill="#f0f6fc" font-size="13.5" font-weight="700">How it is coded</text>
-<text x="42" y="814" fill="#8b949e" font-size="12">Front end: ES modules, lit-html templating, no build step, shared design system, i18n, light and dark.</text>
-<text x="42" y="830" fill="#8b949e" font-size="12">Back end: Node 26 standard library only, OpenAPI description, problem+json errors, ETag, Brotli.</text>
-<text x="42" y="846" fill="#8b949e" font-size="12">Security: strict CSP, Trusted Types, origin checks, rate limiting, secret scanning on every commit.</text>
-<text x="42" y="862" fill="#8b949e" font-size="12">Quality: automated tests, type checking, lint ratchets, diagram linting and release automation.</text>
-<rect x="30" y="891" width="14" height="12" rx="3" fill="#161b22" stroke="#f778ba" stroke-width="1.6"/><text x="50" y="902" fill="#8b949e" font-size="11">Input or source</text>
-<rect x="162.4" y="891" width="14" height="12" rx="3" fill="#161b22" stroke="#58a6ff" stroke-width="1.6"/><text x="182.4" y="902" fill="#8b949e" font-size="11">Part of the app</text>
-<rect x="294.8" y="891" width="14" height="12" rx="3" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/><text x="314.8" y="902" fill="#8b949e" font-size="11">Code that does the work</text>
-<rect x="476.48" y="891" width="14" height="12" rx="3" fill="#161b22" stroke="#f0883e" stroke-width="1.6"/><text x="496.48" y="902" fill="#8b949e" font-size="11">Stored data</text>
+<text x="296" y="583" fill="#f0f6fc" font-size="13.5" font-weight="700">Backoffice web apps</text>
+<text x="296" y="605" fill="#8b949e" font-size="12">overview, invoices,</text>
+<text x="296" y="621" fill="#8b949e" font-size="12">business books</text>
+<rect x="284" y="666" width="226" height="76" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.6"/>
+<text x="296" y="689" fill="#f0f6fc" font-size="13.5" font-weight="700">Monoframe site</text>
+<text x="296" y="711" fill="#8b949e" font-size="12">responsive, print CSS,</text>
+<text x="296" y="727" fill="#8b949e" font-size="12">vCard export</text>
+<rect x="594" y="234" width="219" height="76" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
+<text x="606" y="257" fill="#f0f6fc" font-size="13.5" font-weight="700">MSClassic hub</text>
+<text x="606" y="279" fill="#8b949e" font-size="12">REST JSON API, SSE,</text>
+<text x="606" y="295" fill="#8b949e" font-size="12">domain maths, job queue</text>
+<rect x="594" y="446" width="219" height="76" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
+<text x="606" y="469" fill="#f0f6fc" font-size="13.5" font-weight="700">Personal server</text>
+<text x="606" y="491" fill="#8b949e" font-size="12">apps mounted by path,</text>
+<text x="606" y="507" fill="#8b949e" font-size="12">profiles, server-side rules</text>
+<rect x="594" y="560" width="219" height="76" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
+<text x="606" y="583" fill="#f0f6fc" font-size="13.5" font-weight="700">Backoffice server</text>
+<text x="606" y="605" fill="#8b949e" font-size="12">own process and data,</text>
+<text x="606" y="621" fill="#8b949e" font-size="12">this PC only</text>
+<rect x="594" y="674" width="219" height="60" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
+<text x="606" y="697" fill="#f0f6fc" font-size="13.5" font-weight="700">Monoframe server</text>
+<text x="606" y="719" fill="#8b949e" font-size="12">static delivery</text>
+<rect x="594" y="772" width="219" height="76" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
+<text x="606" y="795" fill="#f0f6fc" font-size="13.5" font-weight="700">Shared base</text>
+<text x="606" y="817" fill="#8b949e" font-size="12">design tokens, UI components,</text>
+<text x="606" y="833" fill="#8b949e" font-size="12">suite server, request guard</text>
+<rect x="873" y="234" width="199" height="76" rx="8" fill="#161b22" stroke="#f0883e" stroke-width="1.6"/>
+<text x="885" y="257" fill="#f0f6fc" font-size="13.5" font-weight="700">SQLite (WAL)</text>
+<text x="885" y="279" fill="#8b949e" font-size="12">prepared statements,</text>
+<text x="885" y="295" fill="#8b949e" font-size="12">one record per item id</text>
+<rect x="873" y="446" width="199" height="76" rx="8" fill="#161b22" stroke="#f0883e" stroke-width="1.6"/>
+<text x="885" y="469" fill="#f0f6fc" font-size="13.5" font-weight="700">JSON and SQLite</text>
+<text x="885" y="491" fill="#8b949e" font-size="12">atomic writes, versioning,</text>
+<text x="885" y="507" fill="#8b949e" font-size="12">AES-256-GCM for secrets</text>
+<rect x="873" y="560" width="199" height="76" rx="8" fill="#161b22" stroke="#f0883e" stroke-width="1.6"/>
+<text x="885" y="583" fill="#f0f6fc" font-size="13.5" font-weight="700">Backup and export</text>
+<text x="885" y="605" fill="#8b949e" font-size="12">VACUUM INTO, integrity</text>
+<text x="885" y="621" fill="#8b949e" font-size="12">and restore checks</text>
+<rect x="30" y="876" width="1042" height="108" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="42" y="898" fill="#f0f6fc" font-size="13.5" font-weight="700">How it is coded</text>
+<text x="42" y="920" fill="#8b949e" font-size="12">Front end: ES modules, lit-html templating, no build step, shared design system, i18n, light and dark.</text>
+<text x="42" y="936" fill="#8b949e" font-size="12">Back end: Node 26 standard library only, OpenAPI description, problem+json errors, ETag, Brotli.</text>
+<text x="42" y="952" fill="#8b949e" font-size="12">Security: strict CSP, Trusted Types, origin checks, rate limiting, secret scanning on every commit.</text>
+<text x="42" y="968" fill="#8b949e" font-size="12">Quality: automated tests, type checking, lint ratchets, diagram linting and release automation.</text>
+<rect x="30" y="997" width="14" height="12" rx="3" fill="#161b22" stroke="#f778ba" stroke-width="1.6"/><text x="50" y="1008" fill="#8b949e" font-size="11">Input or source</text>
+<rect x="162.4" y="997" width="14" height="12" rx="3" fill="#161b22" stroke="#58a6ff" stroke-width="1.6"/><text x="182.4" y="1008" fill="#8b949e" font-size="11">Part of the app</text>
+<rect x="294.8" y="997" width="14" height="12" rx="3" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/><text x="314.8" y="1008" fill="#8b949e" font-size="11">Code that does the work</text>
+<rect x="476.48" y="997" width="14" height="12" rx="3" fill="#161b22" stroke="#f0883e" stroke-width="1.6"/><text x="496.48" y="1008" fill="#8b949e" font-size="11">Stored data</text>
 </svg>

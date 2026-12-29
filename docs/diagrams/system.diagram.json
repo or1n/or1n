@@ -1,7 +1,7 @@
 {
-  "title": "System architecture: three suites on one shared base",
+  "title": "System architecture: four suites on one shared base",
   "subtitle": "Local-first web apps with server-side logic, a browser extension and native Windows companions",
-  "alt": "Inputs flow into the clients of the MSClassic, Personal and Monoframe suites; each suite has its own Node server, built on a shared base, with its own data store and backups.",
+  "alt": "Inputs flow into the clients of the MSClassic, Personal, MONO Backoffice and Monoframe suites; each suite has its own Node server, built on a shared base, with its own data store and backups.",
   "columns": [
     {
       "title": "Inputs",
@@ -9,7 +9,7 @@
         { "id": "pages", "title": "Public market pages", "role": "source", "row": 0, "lines": ["untrusted input,", "allow-listed fields only"] },
         { "id": "screen", "title": "Shared game window", "role": "source", "row": 1, "lines": ["getDisplayMedia stream,", "processed in memory"] },
         { "id": "files", "title": "File imports", "role": "source", "row": 3, "lines": ["bank CSV, PDF, DXF:", "parsed and de-duplicated"] },
-        { "id": "visitor", "title": "Visitors", "role": "source", "row": 4, "lines": ["English and Dutch"] }
+        { "id": "visitor", "title": "Visitors", "role": "source", "row": 5, "lines": ["English and Dutch"] }
       ]
     },
     {
@@ -18,8 +18,9 @@
         { "id": "ext", "title": "Chrome extension", "role": "component", "row": 0, "lines": ["Manifest V3, service worker,", "content scripts"] },
         { "id": "ms", "title": "MSClassic web apps", "role": "component", "row": 1, "lines": ["Wiki, Sin Builder, Scroll Lab,", "Market, NX, Maple Watch"] },
         { "id": "mw", "title": "MWatch and trays", "role": "component", "row": 2, "lines": ["C#, .NET, WinUI 3, Win32:", "overlay, hotkeys, lifecycle"] },
-        { "id": "pa", "title": "Personal web apps", "role": "component", "row": 3, "lines": ["planning, invoicing, finance,", "inventory, documents"] },
-        { "id": "mf", "title": "Monoframe site", "role": "component", "row": 4, "lines": ["responsive, print CSS,", "vCard export"] }
+        { "id": "pa", "title": "Personal web apps", "role": "component", "row": 3, "lines": ["planning, finance,", "inventory, documents"] },
+        { "id": "bo", "title": "Backoffice web apps", "role": "component", "row": 4, "lines": ["overview, invoices,", "business books"] },
+        { "id": "mf", "title": "Monoframe site", "role": "component", "row": 5, "lines": ["responsive, print CSS,", "vCard export"] }
       ]
     },
     {
@@ -27,8 +28,9 @@
       "nodes": [
         { "id": "hub", "title": "MSClassic hub", "role": "process", "row": 1, "lines": ["REST JSON API, SSE,", "domain maths, job queue"] },
         { "id": "psrv", "title": "Personal server", "role": "process", "row": 3, "lines": ["apps mounted by path,", "profiles, server-side rules"] },
-        { "id": "msrv", "title": "Monoframe server", "role": "process", "row": 4, "lines": ["static delivery"] },
-        { "id": "shared", "title": "Shared base", "role": "process", "row": 5, "lines": ["design tokens, UI components,", "suite server, request guard"] }
+        { "id": "bsrv", "title": "Backoffice server", "role": "process", "row": 4, "lines": ["own process and data,", "this PC only"] },
+        { "id": "msrv", "title": "Monoframe server", "role": "process", "row": 5, "lines": ["static delivery"] },
+        { "id": "shared", "title": "Shared base", "role": "process", "row": 6, "lines": ["design tokens, UI components,", "suite server, request guard"] }
       ]
     },
     {
@@ -45,6 +47,8 @@
     { "from": "screen", "to": "ms" },
     { "from": "files", "to": "pa" },
     { "from": "visitor", "to": "mf" },
+    { "from": "bo", "to": "bsrv" },
+    { "from": "bsrv", "to": "json" },
     { "from": "ext", "to": "hub" },
     { "from": "ms", "to": "hub" },
     { "from": "mw", "to": "hub" },
