@@ -73,7 +73,7 @@ Local web apps that each do one job, on one shared UI library, with one small se
 </td>
 <td width="33%" valign="top">
 
-<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/tray-msclassic.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-tray">Tray</a></b><br>Windows tray that starts, stops and watches the local server. One shared program for all three suites, restarting the server after a crash or a file change
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/tray-msclassic.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-msclassic-tray">Tray</a></b><br>Windows tray that starts, stops and watches the local server. One shared program for every suite, restarting the server after a crash or a file change
 
 </td>
 </tr>
@@ -102,11 +102,6 @@ Local web apps that each do one job, on one shared UI library, with one small se
 <tr>
 <td width="33%" valign="top">
 
-🧾 <b><a href="https://github.com/or1n/or1ns-web-mono-invoices">Invoices</a></b><br>Part of the business suite. Invoices and quotes with clients, lines, VAT, discounts and numbering. The live A4 preview is exactly what prints, and every invoice can be searched
-
-</td>
-<td width="33%" valign="top">
-
 📒 <b><a href="https://github.com/or1n/or1ns-web-bookkeeping">Bookkeeping</a></b><br>Purchases, receipts, assets, kilometres and hours for a Dutch one-person business, with the KOR limit. Makes profit and loss statements and income tax figures, each with its calculation
 
 </td>
@@ -115,13 +110,13 @@ Local web apps that each do one job, on one shared UI library, with one small se
 💶 <b><a href="https://github.com/or1n/or1ns-web-finance">Finance</a></b><br>Reads a Rabobank CSV export and shows income and spending per category, shop and month, with fixed costs, subscriptions and what to set aside
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 🗃 <b><a href="https://github.com/or1n/or1ns-web-documents">Documents</a></b><br>Keeps letters, pay slips and receipts in one place and finds any word inside them, with the dates they ask something by
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 ➗ <b><a href="https://github.com/or1n/or1ns-web-splitter">Expense Splitter</a></b><br>Split trip and event costs equally, by percentage, shares or exact amounts, in any currency. Settles everything in as few payments as sensible and exports to CSV
@@ -132,21 +127,38 @@ Local web apps that each do one job, on one shared UI library, with one small se
 🗂 <b><a href="https://github.com/or1n/or1ns-web-app-inventory">App Inventory</a></b><br>What is installed on a Windows PC, how big it is and what has an update, compared between two PCs. Builds a clean-up and update script you read before running it
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 🏠 <b><a href="https://github.com/or1n/or1ns-web-home-inventory">Home Inventory</a></b><br>Find anything across rooms and boxes, with photos, QR labels and suggestions for where a new thing belongs. Draws your floor plan from a DXF drawing in 2D and turnable 3D
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
-<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/tray-personal.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-personal-tray">Tray</a></b><br>Windows tray that starts, stops and watches the local server. One shared program for all three suites, restarting the server after a crash or a file change
+<img src="https://raw.githubusercontent.com/or1n/or1ns-web-shared/main/assets/app-icons/tray-personal.png" width="20" height="20" alt=""> <b><a href="https://github.com/or1n/or1ns-web-personal-tray">Tray</a></b><br>Windows tray that starts, stops and watches the local server. One shared program for every suite, restarting the server after a crash or a file change
 
 </td>
 <td width="33%" valign="top">
 
 🔨 <b><a href="https://github.com/or1n/or1ns-web-workshop">Workshop</a></b><br>Things to build and 3D print: plans and part lists beside a 3D model with build steps and animations
+
+</td>
+</tr>
+</table>
+
+### 💼 MONO Backoffice
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+💼 <b><a href="https://github.com/or1n/or1ns-web-mono-backoffice">Backoffice</a></b><br>The business apps as their own local suite: one overview of invoices, the business account, books and deadlines, with its own tray and data folder
+
+</td>
+<td width="50%" valign="top">
+
+🧾 <b><a href="https://github.com/or1n/or1ns-web-mono-invoices">Invoices</a></b><br>Invoices and quotes with clients, lines, VAT, discounts and numbering. The live A4 preview is exactly what prints, and every invoice can be searched
 
 </td>
 </tr>
