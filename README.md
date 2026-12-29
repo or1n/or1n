@@ -90,53 +90,53 @@ Local web apps that each do one job, on one shared UI library, with one small se
 </td>
 <td width="33%" valign="top">
 
-🗓 <b><a href="https://github.com/or1n/or1ns-web-personal-planner">Planner</a></b><br>Nested lists, repeats and saved filters, with My Day, a week view and calendar feeds. A separate To buy list holds several shop offers per product, with prices and links
+🗓 <b><a href="https://github.com/or1n/or1ns-web-planner">Planner</a></b><br>Nested lists, repeats and saved filters, with My Day, a week view and calendar feeds. A separate To buy list holds several shop offers per product, with prices and links
 
 </td>
 <td width="33%" valign="top">
 
-📄 <b><a href="https://github.com/or1n/or1ns-web-personal-resume">Resume Builder</a></b><br>Build a Dutch or English CV from blocks you drag into rows and columns, in several versions. Exports to PDF, plain text or a one-column view that ATS software reads
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-🧾 <b><a href="https://github.com/or1n/or1ns-web-personal-invoices">Invoices</a></b><br>Invoices and quotes with clients, lines, VAT, discounts and numbering. The live A4 preview is exactly what prints, and every invoice can be searched
-
-</td>
-<td width="33%" valign="top">
-
-📒 <b><a href="https://github.com/or1n/or1ns-web-personal-bookkeeping">Bookkeeping</a></b><br>Purchases, receipts, assets, kilometres and hours for a Dutch one-person business, with the KOR limit. Makes profit and loss statements and income tax figures, each with its calculation
-
-</td>
-<td width="33%" valign="top">
-
-💶 <b><a href="https://github.com/or1n/or1ns-web-personal-finance">Finance</a></b><br>Reads a Rabobank CSV export and shows income and spending per category, shop and month, with fixed costs, subscriptions and what to set aside
+📄 <b><a href="https://github.com/or1n/or1ns-web-resume">Resume Builder</a></b><br>Build a Dutch or English CV from blocks you drag into rows and columns, in several versions. Exports to PDF, plain text or a one-column view that ATS software reads
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-🗃 <b><a href="https://github.com/or1n/or1ns-web-personal-documents">Documents</a></b><br>Keeps letters, pay slips and receipts in one place and finds any word inside them, with the dates they ask something by
+🧾 <b><a href="https://github.com/or1n/or1ns-web-mono-invoices">Invoices</a></b><br>Part of the business suite. Invoices and quotes with clients, lines, VAT, discounts and numbering. The live A4 preview is exactly what prints, and every invoice can be searched
 
 </td>
 <td width="33%" valign="top">
 
-➗ <b><a href="https://github.com/or1n/or1ns-web-personal-splitter">Expense Splitter</a></b><br>Split trip and event costs equally, by percentage, shares or exact amounts, in any currency. Settles everything in as few payments as sensible and exports to CSV
+📒 <b><a href="https://github.com/or1n/or1ns-web-bookkeeping">Bookkeeping</a></b><br>Purchases, receipts, assets, kilometres and hours for a Dutch one-person business, with the KOR limit. Makes profit and loss statements and income tax figures, each with its calculation
 
 </td>
 <td width="33%" valign="top">
 
-🗂 <b><a href="https://github.com/or1n/or1ns-web-personal-app-inventory">App Inventory</a></b><br>What is installed on a Windows PC, how big it is and what has an update, compared between two PCs. Builds a clean-up and update script you read before running it
+💶 <b><a href="https://github.com/or1n/or1ns-web-finance">Finance</a></b><br>Reads a Rabobank CSV export and shows income and spending per category, shop and month, with fixed costs, subscriptions and what to set aside
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-🏠 <b><a href="https://github.com/or1n/or1ns-web-personal-home-inventory">Home Inventory</a></b><br>Find anything across rooms and boxes, with photos, QR labels and suggestions for where a new thing belongs. Draws your floor plan from a DXF drawing in 2D and turnable 3D
+🗃 <b><a href="https://github.com/or1n/or1ns-web-documents">Documents</a></b><br>Keeps letters, pay slips and receipts in one place and finds any word inside them, with the dates they ask something by
+
+</td>
+<td width="33%" valign="top">
+
+➗ <b><a href="https://github.com/or1n/or1ns-web-splitter">Expense Splitter</a></b><br>Split trip and event costs equally, by percentage, shares or exact amounts, in any currency. Settles everything in as few payments as sensible and exports to CSV
+
+</td>
+<td width="33%" valign="top">
+
+🗂 <b><a href="https://github.com/or1n/or1ns-web-app-inventory">App Inventory</a></b><br>What is installed on a Windows PC, how big it is and what has an update, compared between two PCs. Builds a clean-up and update script you read before running it
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+🏠 <b><a href="https://github.com/or1n/or1ns-web-home-inventory">Home Inventory</a></b><br>Find anything across rooms and boxes, with photos, QR labels and suggestions for where a new thing belongs. Draws your floor plan from a DXF drawing in 2D and turnable 3D
 
 </td>
 <td width="33%" valign="top">
@@ -146,7 +146,7 @@ Local web apps that each do one job, on one shared UI library, with one small se
 </td>
 <td width="33%" valign="top">
 
-🔨 <b><a href="https://github.com/or1n/or1ns-web-personal-workshop">Workshop</a></b><br>Things to build and 3D print: plans and part lists beside a 3D model with build steps and animations
+🔨 <b><a href="https://github.com/or1n/or1ns-web-workshop">Workshop</a></b><br>Things to build and 3D print: plans and part lists beside a 3D model with build steps and animations
 
 </td>
 </tr>
