@@ -85,7 +85,7 @@ Local web apps that each do one job, on one shared UI library, with one small se
 <tr>
 <td width="33%" valign="top">
 
-🗄 <b><a href="https://github.com/or1n/or1ns-web-personal-hub">Hub</a></b><br>The place for this suite's saved data. The data itself stays on your own PC, not in the repository
+🗄 <b><a href="https://github.com/or1n/or1ns-web-personal-hub">Hub</a></b><br>Medicines and supplements with stock, intake log, reorder days and costs, plus an overview of the other apps. The data stays on your own PC
 
 </td>
 <td width="33%" valign="top">
@@ -142,6 +142,11 @@ Local web apps that each do one job, on one shared UI library, with one small se
 <td width="33%" valign="top">
 
 🔨 <b><a href="https://github.com/or1n/or1ns-web-workshop">Workshop</a></b><br>Things to build and 3D print: plans and part lists beside a 3D model with build steps and animations
+
+</td>
+<td width="33%" valign="top">
+
+🧭 <b><a href="https://github.com/or1n/or1ns-web-work-floor">Work floor</a></b><br>Coding sessions and agents on one page: state, tokens and who waits on whom, read from local files
 
 </td>
 </tr>
